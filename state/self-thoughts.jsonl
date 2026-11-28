@@ -158,3 +158,4 @@
 {"ts": "2026-11-28T20:35:10Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 7 次，写下了 4 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 4}, {"k": "thought_age", "v": 0.07792295}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4945896166666667}]}
 {"ts": "2026-11-28T20:48:20Z", "model": "openai", "thought": "我该查清决策总数与最近列表仅 205 条的差距，避免把记录缺失误当成状态正常。", "material_len": 1048}
 {"ts": "2026-11-28T20:48:25Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 6 次，写下了 2 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 2}, {"k": "thought_age", "v": 0.09057911666666667}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.40724578333333333}]}
+{"ts": "2026-11-28T21:00:37Z", "model": "codearts/GLM-5.2", "thought": "计数器虚增的问题我上次就指出了，现在差距还在扩大，没有新发现——这本身说明修复没落地。", "material_len": 1056}
