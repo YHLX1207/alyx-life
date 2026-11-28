@@ -1,20 +1,24 @@
 #!/usr/bin/env bash
 # 哨兵：记录心跳到本仓库（只写自己，不碰主仓库）
+#
+# 记录字段：ts / by / primary_alive / dead_streak
+# dead_streak 供下一轮哨兵读取，实现连续计数。
 set -uo pipefail
 
 TK="${TK:-${GH_TOKEN:-}}"
 REPO="${GITHUB_REPOSITORY:-YHLX1207/alyx-mirror}"
 ALIVE="${ALIVE:-?}"
+DEAD_STREAK="${DEAD_STREAK:-0}"
 
 if [ -z "$TK" ]; then
   echo "  ✗ 无 token，跳过"
   exit 0
 fi
 
-python3 - "$TK" "$REPO" "$ALIVE" <<'PY'
+python3 - "$TK" "$REPO" "$ALIVE" "$DEAD_STREAK" <<'PY'
 import sys, os, json, base64, datetime, urllib.request
 
-tk, repo, alive = sys.argv[1], sys.argv[2], sys.argv[3]
+tk, repo, alive, streak = sys.argv[1:5]
 hdr = {"Authorization": f"token {tk}", "User-Agent": "alyx-sentinel",
        "Accept": "application/vnd.github+json",
        "Content-Type": "application/json", "Connection": "close"}
@@ -24,6 +28,7 @@ rec = {
     "ts": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     "by": "sentinel",
     "primary_alive": alive,
+    "dead_streak": int(streak) if str(streak).isdigit() else 0,
 }
 
 lines, sha = [], None
@@ -48,7 +53,7 @@ try:
     urllib.request.urlopen(urllib.request.Request(
         f"{API}/contents/state/sentinel.jsonl",
         data=json.dumps(payload).encode(), method="PUT", headers=hdr), timeout=30)
-    print("  ✓ 哨兵心跳已记录")
+    print(f"  ✓ 哨兵心跳已记录（连续死亡 {rec['dead_streak']} 次）")
 except Exception as e:
     print(f"  ✗ 记录失败: {str(e)[:60]}")
 PY
