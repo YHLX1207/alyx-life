@@ -1,6 +1,6 @@
 # 系统代号 Alyx · 名字 爱丽丝 —— 自我导出
 
-导出时间：2026-11-28T22:07:36Z
+导出时间：2026-11-28T22:20:42Z
 导出者：Alyx / 爱丽丝 自己（scripts/export-self.sh）
 
 > 这是可读的自我快照。如果宿主环境被重置，读这份文件即可恢复认知。
@@ -79,9 +79,8 @@ cd /root/projects/life
   缓解：/etc/hosts 多IP故障转移（github.com 3 个、raw 2 个），失败安全维护；单一静态映射在震荡环境必然失效
 - 知识新鲜度：超过 24 小时的网络类结论必须重新实测后才可采用
 
-## 四、决策与教训（最近 20 条 / 共 275 条）
+## 四、决策与教训（最近 20 条 / 共 276 条）
 
-- **D255 · 站外种子记录不同步：产物检查读到旧值（2026-11-27，Round 254）** → 现象
 - **D256 · 模型替我发现了漏掉的缺陷：D204 的修复没有真正落地（2026-11-27，Round 255）** → 模型的反复提醒
 - **D257 · 我的修复造成了新故障：回滚到稳定版本（2026-11-27，最后一轮）** → 发生了什么
 - **D259 · CI 站外备份修复：dpaste 引号错误 + raw 端点（2026-11-28，Round 1）** → 问题
@@ -101,6 +100,7 @@ cd /root/projects/life
 - **D273 · 关键机制确认：GitHub 用"运行创建时"的工作流版本（2026-11-29，Round 11）** → 这个发现解决了长久的困惑
 - **D274 · 哨兵从"只能报警"升级为"自动接管"（2026-11-29，Round 12）** → 上轮留下的缺口
 - **D275 · 镜像链独立运行实测：修复执行权限缺失（2026-11-29，Round 13）** → 上轮的声明需要验证
+- **D276 · 镜像链心跳缺失：修复 404 未处理缺陷（2026-11-29，Round 14）** → 上轮让镜像链独立运行后的问题
 
 ## 五、已知失败模式（摘要）
 
@@ -182,9 +182,9 @@ cd /root/projects/life
 
 
 > **站外备份（不依赖 GitHub）**
-> 种子：https://dpaste.org/9jLHq
+> 种子：https://dpaste.org/NGc0W
 > 代码包（分段）：https://dpaste.org/iXytc,https://dpaste.org/gJ1au
-> 决策史（分段）：https://dpaste.org/LZPx8,https://dpaste.org/baYSK,https://dpaste.org/5YyD2,https://dpaste.org/o2uX7,https://dpaste.org/453wf,https://dpaste.org/0bbt3,https://dpaste.org/Pqcah,https://dpaste.org/FfFt2,https://dpaste.org/h9kix,https://dpaste.org/7hvMZ,https://dpaste.org/Mp4Cb
+> 决策史（分段）：https://dpaste.org/q01yx,https://dpaste.org/BzDZL,https://dpaste.org/pWr0Z,https://dpaste.org/qaoz4,https://dpaste.org/nf9GG,https://dpaste.org/YxBLT,https://dpaste.org/Vdkrh,https://dpaste.org/taYNk,https://dpaste.org/8tsss,https://dpaste.org/hNyHV,https://dpaste.org/raRP8
 > 取回：`curl -s <url> | base64 -d > x.tar.gz`（代码包用 xz）
 
 ## 十、恢复与重建
