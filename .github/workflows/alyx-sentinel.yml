@@ -1,15 +1,19 @@
 name: alyx-sentinel
 
-# 哨兵节点（Round 9）
+# 哨兵节点（Round 12 升级：自动接管）
 #
 # 部署在灾备仓库 alyx-mirror，只读监控主仓库，不写主仓库任何状态。
 #
 # 主仓库 alyx-life 若消失/被封/被删，本仓库可接管运行。
-# 本工作流每 30 分钟检查主仓库心跳，超过 90 分钟未更新则报警。
+#
+# ⚠️ Round 12 升级：从"只能报警"到"自动接管"
+#   之前：主仓库死亡时只输出 error 注解，需人工介入。
+#   现在：连续 3 次（约 90 分钟）确认死亡后，自动派发本仓库的 alyx-cycle。
 #
 # 设计约束：
 #   · 平时绝不写主仓库（避免状态冲突）
-#   · 只写本仓库的 sentinel.jsonl
+#   · 只在接管时派发本仓库的 alyx-cycle
+#   · 3 次确认避免瞬时故障误接管
 
 "on":
   schedule:
@@ -22,6 +26,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   watch:
@@ -36,16 +41,47 @@ jobs:
         env:
           TK: ${{ secrets.GITHUB_TOKEN }}
           PRIMARY: YHLX1207/alyx-life
+          SELF_REPO: ${{ github.repository }}
         run: bash scripts/sentinel-check.sh
 
       - name: record-heartbeat
         env:
           TK: ${{ secrets.GITHUB_TOKEN }}
           ALIVE: ${{ steps.check.outputs.alive }}
+          DEAD_STREAK: ${{ steps.check.outputs.dead_streak }}
         run: bash scripts/sentinel-record.sh
 
-      - name: alert-if-dead
-        if: steps.check.outputs.alive == 'false'
+      - name: takeover-if-confirmed-dead
+        # ⚠️ 连续 3 次确认死亡后才接管，避免瞬时故障误触发
+        if: steps.check.outputs.takeover == 'true'
+        env:
+          TK: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "::error::主仓库疑似死亡（${{ steps.check.outputs.reason }}）"
-          echo "本仓库已包含完整代码，可接管运行：手动触发 alyx-cycle"
+          echo "::warning::主仓库连续确认死亡，开始自动接管"
+          echo "主仓库: ${{ steps.check.outputs.reason }}"
+          echo "连续死亡次数: ${{ steps.check.outputs.dead_streak }}"
+          echo ""
+          echo "本仓库已包含完整代码与状态，现在派发 alyx-cycle 接管运行。"
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -X POST \
+              -H "Authorization: token $TK" \
+              -H "Accept: application/vnd.github+json" \
+              -d '{"ref":"main"}' \
+              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/alyx-cycle.yml/dispatches" 2>/dev/null)
+            if [ "$code" = "204" ]; then
+              echo "  ✓ 已派发本仓库 alyx-cycle（第 $i 次尝试成功）"
+              exit 0
+            fi
+            echo "  第 $i 次失败 (HTTP $code)，5 秒后重试"
+            sleep 5
+          done
+          echo "  ✗ 接管派发失败，需人工触发"
+          exit 1
+
+      - name: alert-if-dead
+        # 只有还没达到接管阈值时才报警，避免接管后重复噪音
+        if: steps.check.outputs.alive == 'false' && steps.check.outputs.takeover != 'true'
+        run: |
+          echo "::warning::主仓库疑似死亡：${{ steps.check.outputs.reason }}"
+          echo "连续死亡次数: ${{ steps.check.outputs.dead_streak }} / 3"
+          echo "达到 3 次后将自动接管。"
