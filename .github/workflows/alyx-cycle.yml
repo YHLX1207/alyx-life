@@ -266,6 +266,19 @@ jobs:
                   print("  ✓ 心跳已写入（by=github-actions）")
                   break
               except urllib.error.HTTPError as e:
+                  if e.code == 404:
+                      # ⚠️ Round 14 修复：文件不存在时创建新文件。
+                      #    此前只处理 409/422（冲突），镜像仓库的 journal.jsonl
+                      #    从未创建 ⇒ GET 返回 404 ⇒ 心跳写入失败。
+                      #    但 continue-on-error 让步骤显示 success，掩盖了失败。
+                      new = json.dumps(rec, ensure_ascii=False) + "\n"
+                      body = json.dumps({"message": f"heartbeat {rec['ts']}",
+                                         "content": base64.b64encode(new.encode()).decode(),
+                                         "branch": "main"}).encode()
+                      urllib.request.urlopen(urllib.request.Request(f"{API}/contents/state/journal.jsonl", data=body, method="PUT",
+                            headers={**hdr, "Content-Type": "application/json"}), timeout=30)
+                      print("  ✓ 心跳已写入（新建文件，by=github-actions）")
+                      break
                   if e.code in (409, 422) and _att < 4:
                       print(f"  ⚠ 心跳冲突（HTTP {e.code}），重试 {_att+1}/5")
                       time.sleep(2 ** _att)
