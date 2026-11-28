@@ -142,3 +142,4 @@
 {"ts": "2026-11-28T18:38:07Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 0.13, "beats": 145}], "takeover_needed": false}
 {"ts": "2026-11-28T18:59:23Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 0.48, "beats": 145}], "takeover_needed": false}
 {"ts": "2026-11-28T19:20:50Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 0.34, "beats": 146}], "takeover_needed": false}
+{"ts": "2026-11-28T19:42:09Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 0.2, "beats": 147}], "takeover_needed": false}
