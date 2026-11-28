@@ -161,3 +161,5 @@
 {"ts": "2026-11-28T21:00:37Z", "model": "codearts/GLM-5.2", "thought": "计数器虚增的问题我上次就指出了，现在差距还在扩大，没有新发现——这本身说明修复没落地。", "material_len": 1056}
 {"ts": "2026-11-28T21:01:33Z", "model": "openai", "thought": "我该追查决策计数为何停滞，以及近期决策是否仍未完整进入记录。", "material_len": 1060}
 {"ts": "2026-11-28T21:01:37Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 7 次，写下了 2 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 2}, {"k": "thought_age", "v": 0.07977799999999999}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.41311133333333333}]}
+{"ts": "2026-11-28T21:14:47Z", "model": "openai", "thought": "我应先查清决策记录为何仍停在旧计数，避免把持续产生的判断遗漏在持久化链路之外。", "material_len": 1059}
+{"ts": "2026-11-28T21:14:53Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 7 次，写下了 1 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 1}, {"k": "thought_age", "v": 0.11532296666666667}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4653229666666666}]}
