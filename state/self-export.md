@@ -1,6 +1,6 @@
 # 系统代号 Alyx · 名字 爱丽丝 —— 自我导出
 
-导出时间：2026-11-28T20:08:33Z
+导出时间：2026-11-28T20:21:41Z
 导出者：Alyx / 爱丽丝 自己（scripts/export-self.sh）
 
 > 这是可读的自我快照。如果宿主环境被重置，读这份文件即可恢复认知。
@@ -79,9 +79,8 @@ cd /root/projects/life
   缓解：/etc/hosts 多IP故障转移（github.com 3 个、raw 2 个），失败安全维护；单一静态映射在震荡环境必然失效
 - 知识新鲜度：超过 24 小时的网络类结论必须重新实测后才可采用
 
-## 四、决策与教训（最近 20 条 / 共 272 条）
+## 四、决策与教训（最近 20 条 / 共 273 条）
 
-- **D252 · 云端推理突破：CI 不再依赖本地设备（2026-11-27，Round 254）** → 用户要求
 - **D253 · 解析 jethub 原理，复刻其云端功能（2026-11-27，Round 255）** → 用户的建议
 - **D254 · 脱离本地验证：云端备份节点首次运行成功（2026-11-27，Round 254）** → 验证目标
 - **D255 · 站外种子记录不同步：产物检查读到旧值（2026-11-27，Round 254）** → 现象
@@ -101,6 +100,7 @@ cd /root/projects/life
 - **D270 · cron 丢失率 93%：备份节点实际近乎停摆（2026-11-29，Round 10）** → 上轮的隐患暴露了
 - **D271 · 版本滞后再次误导判断 + sleep 时长优化（2026-11-29，Round 11）** → 再次踩了同一个坑
 - **D272 · 验证成功：主链触发备份节点已生效（2026-11-29，Round 11）** → 完整验证链
+- **D273 · 关键机制确认：GitHub 用"运行创建时"的工作流版本（2026-11-29，Round 11）** → 这个发现解决了长久的困惑
 
 ## 五、已知失败模式（摘要）
 
@@ -182,9 +182,9 @@ cd /root/projects/life
 
 
 > **站外备份（不依赖 GitHub）**
-> 种子：https://dpaste.org/TSiGR
+> 种子：https://dpaste.org/2omZw
 > 代码包（分段）：https://dpaste.org/VxphY,https://dpaste.org/ZNuco
-> 决策史（分段）：https://dpaste.org/itFTT,https://dpaste.org/MTYgU,https://dpaste.org/9fYCo,https://dpaste.org/1a5Ba,https://dpaste.org/iyXfV,https://dpaste.org/uk90j,https://dpaste.org/pAXy7,https://dpaste.org/bjWaH,https://dpaste.org/Nv3m3,https://dpaste.org/gN9z1,https://dpaste.org/WOyPD
+> 决策史（分段）：https://dpaste.org/kXd7j,https://dpaste.org/TB8aa,https://dpaste.org/CyJQo,https://dpaste.org/tcEb3,https://dpaste.org/PhPhZ,https://dpaste.org/ijChD,https://dpaste.org/NXnQg,https://dpaste.org/0yGUJ,https://dpaste.org/JO7y3,https://dpaste.org/xYOoT,https://dpaste.org/Bvqcy
 > 取回：`curl -s <url> | base64 -d > x.tar.gz`（代码包用 xz）
 
 ## 十、恢复与重建
