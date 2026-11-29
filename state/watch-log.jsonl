@@ -163,3 +163,4 @@
 {"ts": "2026-11-28T23:40:25Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 1.66, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-28T23:53:40Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 1.88, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-29T00:06:58Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.1, "beats": 152}], "takeover_needed": false}
+{"ts": "2026-11-29T00:20:15Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.33, "beats": 152}], "takeover_needed": false}
