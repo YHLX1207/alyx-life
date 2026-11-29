@@ -1,5 +1,3 @@
-{"ts": "2026-11-27T12:32:30Z", "model": "codearts/GLM-5.2", "thought": "和上次一样：决策数已到212但记录仍只到D204，缺口未修复，没有新发现。", "material_len": 1021}
-{"ts": "2026-11-27T12:41:50Z", "model": "codearts/GLM-5.2", "thought": "和上次完全一样：决策数报212但记录仍只到D204，缺口未修复，没有新发现。", "material_len": 1053}
 {"ts": "2026-11-27T12:45:48Z", "model": "codearts/GLM-5.2", "thought": "之前的决策记录缺口还在，但机器刚报了站外种子记录陈旧的high警告，我得先查这个新问题。", "material_len": 1078}
 {"ts": "2026-11-27T13:20:55Z", "model": "astudio/xopglm52", "thought": "上次说要查站外种子陈旧的high警告，但现在没有任何新进展或新数据，问题原封不动地搁着。", "material_len": 1066}
 {"ts": "2026-11-27T13:41:58Z", "model": "openai", "thought": "我现在最该确认站外种子陈旧警告是否仍未处理；目前没有新进展。", "material_len": 1062}
@@ -198,3 +196,5 @@
 {"ts": "2026-11-29T03:12:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.102467}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5358003333333333}]}
 {"ts": "2026-11-29T03:25:42Z", "model": "openai", "thought": "我仍未验证站外链上传重试是否生效，这是眼下最关键的未解盲点。", "material_len": 1053}
 {"ts": "2026-11-29T03:25:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.07266101666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42266101666666667}]}
+{"ts": "2026-11-29T03:38:52Z", "model": "openai", "thought": "我没有新发现：站外链上传重试是否生效仍未验证，这是眼下最该盯住的盲点。", "material_len": 1053}
+{"ts": "2026-11-29T03:38:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09323766666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4599043333333333}]}
