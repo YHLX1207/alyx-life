@@ -3,8 +3,8 @@
   "id": "actions",
   "did": null,
   "first_seen": "2026-11-25T16:05:34Z",
-  "last_seen": "2026-11-28T23:53:39Z",
-  "beats": 164,
+  "last_seen": "2026-11-29T00:06:57Z",
+  "beats": 165,
   "kind": "actions",
   "caps": [
    "bootstrap",
@@ -50,15 +50,14 @@
    "self-reflection",
    "snapshot-release"
   ],
-  "age_hours": 1.88
+  "age_hours": 2.1
  },
  "_summary": {
-  "ts": "2026-11-28T23:53:39Z",
+  "ts": "2026-11-29T00:06:57Z",
   "total_nodes": 2,
   "active_nodes": [
-   "actions",
-   "device-localhost"
+   "actions"
   ],
-  "quorum": "healthy"
+  "quorum": "degraded"
  }
 }
