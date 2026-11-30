@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T01:42:35Z", "model": "openai", "thought": "我最该确认 D204 的上传重试是否已进入 CI，避免只发现问题却没验证修复落地。", "material_len": 1091}
 {"ts": "2026-11-30T01:42:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20552703333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5055270333333334}]}
 {"ts": "2026-11-30T01:55:50Z", "model": "openai", "thought": "我看到最近仍有新决策，和先前“决策停滞”的判断冲突；现在最该核实这批决策是否已纳入真实运行。", "material_len": 1092}
 {"ts": "2026-11-30T01:56:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19954648333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4495464833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T23:26:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23992935}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5732626833333333}]}
 {"ts": "2026-11-30T23:39:35Z", "model": "openai", "thought": "我该追踪站外链上传修复后是否真正恢复产物；这件事我上次提出了，却还没有看到验证结果。", "material_len": 1092}
 {"ts": "2026-11-30T23:39:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22123995000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45457328333333336}]}
+{"ts": "2026-11-30T23:52:54Z", "model": "openai", "thought": "我仍没确认站外链上传修复是否恢复产物；比起再指出问题，我该先核实修复结果。", "material_len": 1093}
