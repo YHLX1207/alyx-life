@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T19:58:42Z", "model": "openai", "thought": "我现在该查明 D204 的上传重试是否进了 CI；没有闭环证据，这个问题仍未解决。", "material_len": 1067}
 {"ts": "2026-11-29T19:58:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.08582161666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.36915495000000004}]}
 {"ts": "2026-11-29T20:11:54Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否进入 CI；目前仍没有闭环证据，除此之外没有新的发现。", "material_len": 1064}
 {"ts": "2026-11-29T20:12:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.10791440000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47458106666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T17:39:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24002235}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5233556833333333}]}
 {"ts": "2026-11-30T17:52:26Z", "model": "openai", "thought": "我该弄清为何反复发现发布与校验盲点，却始终没有把它们转化为新的判断。", "material_len": 1083}
 {"ts": "2026-11-30T17:52:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18678968333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45345635}]}
+{"ts": "2026-11-30T18:05:48Z", "model": "openai", "thought": "我该追查这些校验盲点为何持续出现，并把修复沉淀成能阻止同类问题的新判断。", "material_len": 1085}
