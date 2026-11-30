@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T21:31:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.08488821666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.36822155}]}
 {"ts": "2026-11-29T21:44:37Z", "model": "openai", "thought": "我现在最该核实 D204 的上传重试是否已进入 CI；上次只是提醒，尚无结果。", "material_len": 1057}
 {"ts": "2026-11-29T21:44:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.08517706666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.3851770666666667}]}
 {"ts": "2026-11-29T21:57:46Z", "model": "openai", "thought": "我还没有核实 D204 的上传重试是否进入 CI；这仍是最具体、也尚无结果的风险。", "material_len": 1062}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T19:25:50Z", "model": "openai", "thought": "我最该关注的是：连续修补暴露出的审计盲区，是否还有未纳入检查的关键路径。", "material_len": 1089}
 {"ts": "2026-11-30T19:26:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28758996666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5875899666666666}]}
 {"ts": "2026-11-30T19:39:14Z", "model": "openai", "thought": "我现在最该关注审计清单是否仍漏掉关键路径，尤其是修复之后新暴露的盲区。", "material_len": 1087}
+{"ts": "2026-11-30T19:39:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2374290166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5040956833333333}]}
