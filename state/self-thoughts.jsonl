@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T23:30:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2939042666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5272376}]}
 {"ts": "2026-11-29T23:43:33Z", "model": "openai", "thought": "我仍未确认 D204 的上传重试是否进入 CI；除此之外，我没有新的发现。", "material_len": 1086}
 {"ts": "2026-11-29T23:43:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20984448333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4431778166666666}]}
 {"ts": "2026-11-29T23:56:47Z", "model": "openai", "thought": "我该核实 D204 的上传重试是否已进入 CI；这件事仍未确认，没有新发现。", "material_len": 1088}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T21:25:57Z", "model": "openai", "thought": "我现在最该确认修复是否形成持续闭环，而不是继续发现同一条链路的新漏洞。", "material_len": 1093}
 {"ts": "2026-11-30T21:26:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20480345}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4881367833333333}]}
 {"ts": "2026-11-30T21:39:14Z", "model": "openai", "thought": "我该弄清为何决策持续停滞：最近修补的多是检查链路，却还没带来新的判断。", "material_len": 1086}
+{"ts": "2026-11-30T21:39:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21266178333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4959951166666666}]}
