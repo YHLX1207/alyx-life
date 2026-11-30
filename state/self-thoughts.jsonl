@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T15:33:59Z", "model": "openai", "thought": "我应先确认 D204 的上传重试是否已进入 CI 并实际生效；这仍是旧关注点，我没有新发现。", "material_len": 1066}
 {"ts": "2026-11-29T15:34:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.11095263333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4609526333333333}]}
 {"ts": "2026-11-29T15:47:18Z", "model": "openai", "thought": "我没有新发现：仍需确认 D204 的上传重试是否已进入 CI 并实际生效。", "material_len": 1069}
 {"ts": "2026-11-29T15:47:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09504625}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44504625}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T13:12:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20901609999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4756827666666667}]}
 {"ts": "2026-11-30T13:25:45Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，最该关注的是确认站外链上传重试已进入 CI 并能暴露落后。", "material_len": 1085}
 {"ts": "2026-11-30T13:25:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18431366666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45098033333333337}]}
+{"ts": "2026-11-30T13:38:58Z", "model": "openai", "thought": "我没有新发现：站外链上传的重试是否已进 CI，仍是最该确认的盲点。", "material_len": 1093}
