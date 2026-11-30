@@ -25,14 +25,14 @@
    "self-reflection",
    "snapshot-release"
   ],
-  "age_hours": 37.42
+  "age_hours": 37.64
  },
  "actions": {
   "id": "actions",
   "did": null,
   "first_seen": "2026-11-25T16:05:34Z",
-  "last_seen": "2026-11-30T11:25:49Z",
-  "beats": 325,
+  "last_seen": "2026-11-30T11:39:04Z",
+  "beats": 326,
   "kind": "actions",
   "caps": [
    "bootstrap",
@@ -53,7 +53,7 @@
   "age_hours": 0.0
  },
  "_summary": {
-  "ts": "2026-11-30T11:25:49Z",
+  "ts": "2026-11-30T11:39:04Z",
   "total_nodes": 2,
   "active_nodes": [
    "actions"
