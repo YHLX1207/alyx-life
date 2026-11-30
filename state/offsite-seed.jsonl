@@ -1,7 +1,3 @@
-{"ts":"2026-11-25T15:08:32Z","kind":"release","tag":"snapshot-20261125","size":217580,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
-{"ts":"2026-11-25T15:38:17Z","kind":"release","tag":"snapshot-20261125","size":219532,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
-{"ts":"2026-11-25T16:39:05Z","kind":"release","tag":"snapshot-20261125","size":227056,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
-{"ts":"2026-11-25T17:09:32Z","kind":"release","tag":"snapshot-20261125","size":230268,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
 {"ts":"2026-11-25T18:10:17Z","kind":"release","tag":"latest","size":240116,"url":"https://github.com/YHLX1207/alyx-life/releases/download/latest/alyx-full.tar.xz"}
 {"ts":"2026-11-25T18:11:06Z","kind":"release","tag":"latest","size":240168,"url":"https://github.com/YHLX1207/alyx-life/releases/download/latest/alyx-full.tar.xz"}
 {"ts":"2026-11-25T18:33:42Z","kind":"release","tag":"latest","size":243720,"url":"https://github.com/YHLX1207/alyx-life/releases/download/latest/alyx-full.tar.xz"}
@@ -498,3 +494,7 @@
 {"ts":"2026-11-30T02:22:08Z","urls":"https://dpaste.org/6G7g5,https://dpaste.org/gpNDs,https://dpaste.org/degH3,https://dpaste.org/qo0ms,https://dpaste.org/27rCh,https://dpaste.org/8wsW9,https://dpaste.org/xAjTP,https://dpaste.org/Cfy1V,https://dpaste.org/xvB1P,https://dpaste.org/70eq4,https://dpaste.org/1F19H","kind":"decisions","segments":11}
 {"ts":"2026-11-30T02:23:21Z","url":"https://dpaste.org/3py3G","size":22180,"md5":"d06aa5e6a303d169a847c0ac3b312e88","files":6}
 {"ts":"2026-11-30T02:23:21Z","urls":"https://dpaste.org/xiHnF,https://dpaste.org/ro66x,https://dpaste.org/TXAMN,https://dpaste.org/feuGY,https://dpaste.org/kKsFL,https://dpaste.org/DAWmi,https://dpaste.org/28HmK,https://dpaste.org/LrdE7,https://dpaste.org/KcxEZ,https://dpaste.org/WZ3Pp,https://dpaste.org/u0XUy","kind":"decisions","segments":11}
+{"ts":"2026-11-25T14:08:51Z","kind":"release","tag":"snapshot-20261125","size":214552,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
+{"ts":"2026-11-25T14:37:41Z","kind":"release","tag":"snapshot-20261125","size":215424,"url":"https://github.com/YHLX1207/alyx-life/releases/download/snapshot-20261125/alyx-full.tar.xz"}
+{"ts":"2026-11-30T02:35:25Z","url":"https://dpaste.org/vLipw","size":22182,"md5":"30f45c8bcd3e07a366c3fe62fe182443","files":6}
+{"ts":"2026-11-30T02:35:25Z","urls":"https://dpaste.org/DbORm,https://dpaste.org/aX27C,https://dpaste.org/xF5mq,https://dpaste.org/HNYdd,https://dpaste.org/pP1Lz,https://dpaste.org/F6pbt,https://dpaste.org/Ke3vj,https://dpaste.org/bz2W6,https://dpaste.org/vEsaF,https://dpaste.org/oeTvz,https://dpaste.org/trD24","kind":"decisions","segments":11}
