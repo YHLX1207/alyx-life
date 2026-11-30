@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T04:05:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.08854725}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48854725}]}
 {"ts": "2026-11-29T04:18:45Z", "model": "openai", "thought": "我需要确认站外链上传的重试是否真正生效，否则最新修复仍可能只在本地可靠。", "material_len": 1053}
 {"ts": "2026-11-29T04:18:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09905760000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4157242666666667}]}
 {"ts": "2026-11-29T04:31:59Z", "model": "openai", "thought": "我最该确认站外链上传重试是否已在 CI 中生效；此前我提过这个问题，但记录里还没有验证结果。", "material_len": 1059}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T01:55:50Z", "model": "openai", "thought": "我看到最近仍有新决策，和先前“决策停滞”的判断冲突；现在最该核实这批决策是否已纳入真实运行。", "material_len": 1092}
 {"ts": "2026-11-30T01:56:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19954648333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4495464833333333}]}
 {"ts": "2026-11-30T02:09:08Z", "model": "openai", "thought": "我该先查明决策记录为何停滞，尽管近期仍有修复产出；这是运行记录与实际活动之间尚未解释的断层。", "material_len": 1097}
+{"ts": "2026-11-30T02:09:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21654358333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49987691666666667}]}
