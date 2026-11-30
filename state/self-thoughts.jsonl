@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T01:16:08Z", "model": "openai", "thought": "我没有关于 D204 重试修复是否进入 CI 的新证据，仍无法确认它已落地。", "material_len": 1091}
 {"ts": "2026-11-30T01:16:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17890456666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4122379}]}
 {"ts": "2026-11-30T01:29:19Z", "model": "openai", "thought": "我仍没有 D204 是否进入 CI 的新证据；比起重复怀疑，更该查明它是否落地。", "material_len": 1089}
 {"ts": "2026-11-30T01:29:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17691643333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44358309999999995}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T22:59:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2115839}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47825056666666665}]}
 {"ts": "2026-11-30T23:12:47Z", "model": "openai", "thought": "我该确认最近的产物重试修复是否覆盖唯一活跃节点的站外链上传失败，避免恢复机制只存在于检查工具里。", "material_len": 1088}
 {"ts": "2026-11-30T23:13:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27321951666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5732195166666667}]}
+{"ts": "2026-11-30T23:26:15Z", "model": "openai", "thought": "我现在最该确认的是：站外链上传失败后，重试是否真的能恢复产物，而不只是被检查出来。", "material_len": 1099}
