@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T09:13:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20101365000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45101365}]}
 {"ts": "2026-11-30T09:26:25Z", "model": "openai", "thought": "我需要确认站外链补传修复是否真正可靠；目前仍没有新的验证结果。", "material_len": 1090}
 {"ts": "2026-11-30T09:26:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2009002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48423353333333335}]}
 {"ts": "2026-11-30T09:39:45Z", "model": "openai", "thought": "我还没有验证站外链补传修复是否可靠；这是当前最需要查明的盲点。", "material_len": 1082}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T07:25:43Z", "model": "openai", "thought": "我最该关注的是站外链上传失败后没有重试，可能让发布产物悄悄落后。", "material_len": 1087}
 {"ts": "2026-12-01T07:25:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2240418}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5073751333333333}]}
 {"ts": "2026-12-01T07:39:05Z", "model": "openai", "thought": "我需要确认站外链重试修复是否真正覆盖了失败场景，而不只是补上了表面逻辑。", "material_len": 1083}
+{"ts": "2026-12-01T07:39:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20830973333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4916430666666667}]}
