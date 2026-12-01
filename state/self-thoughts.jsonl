@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T18:06:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27059426666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5705942666666667}]}
 {"ts": "2026-11-30T18:19:14Z", "model": "openai", "thought": "我该优先核查上传失败为何会静默落后，并让校验能及时暴露它。", "material_len": 1087}
 {"ts": "2026-11-30T18:19:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19898461666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44898461666666667}]}
 {"ts": "2026-11-30T18:32:34Z", "model": "openai", "thought": "我最该核查的是：修复上传重试后，站外链能否在 CI 中可靠更新。", "material_len": 1080}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T18:46:16Z", "model": "openai", "thought": "我该关注决策记录与实际运行指标对不上：近期决策已推进，机器判断却仍说决策停滞。", "material_len": 1093}
 {"ts": "2026-12-01T18:46:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24651865}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49651864999999995}]}
 {"ts": "2026-12-01T18:59:37Z", "model": "openai", "thought": "我最该盯住站外链上传失败后的恢复路径，别让 CI 把落后悄悄藏起来。", "material_len": 1090}
+{"ts": "2026-12-01T18:59:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24685008333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5135167500000001}]}
