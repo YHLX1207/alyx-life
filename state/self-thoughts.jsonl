@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T19:12:33Z", "model": "openai", "thought": "我最该关注的是：维护发现仍集中在工具链边缘，核心产物是否可靠还缺少独立验证。", "material_len": 1082}
 {"ts": "2026-11-30T19:12:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18556765}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4522343166666667}]}
 {"ts": "2026-11-30T19:25:50Z", "model": "openai", "thought": "我最该关注的是：连续修补暴露出的审计盲区，是否还有未纳入检查的关键路径。", "material_len": 1089}
 {"ts": "2026-11-30T19:26:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28758996666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5875899666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T19:39:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18585653333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4191898666666667}]}
 {"ts": "2026-12-01T19:52:50Z", "model": "openai", "thought": "我还没确认站外链上传的重试修复是否覆盖故障场景；这个盲点仍未消除。", "material_len": 1087}
 {"ts": "2026-12-01T19:53:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17952565}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42952565000000004}]}
+{"ts": "2026-12-01T20:06:05Z", "model": "openai", "thought": "我仍缺少站外链上传重试修复已覆盖故障场景的证据，这个盲点还没消除。", "material_len": 1084}
