@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T08:46:40Z", "model": "openai", "thought": "我还没有确认站外链上传重试是否恢复，最该追踪的是它在 CI 中能否可靠补传。", "material_len": 1087}
 {"ts": "2026-11-30T08:46:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17946283333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.39612949999999997}]}
 {"ts": "2026-11-30T08:59:51Z", "model": "openai", "thought": "我最该盯住站外链补传是否已在 CI 中可靠恢复；这仍是未验证的故障点。", "material_len": 1089}
 {"ts": "2026-11-30T09:00:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20631741666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4563174166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T06:45:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19499265000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4283259833333333}]}
 {"ts": "2026-12-01T06:59:05Z", "model": "openai", "thought": "我现在最该追查决策为何持续停滞，避免把例行维护误当成新的判断。", "material_len": 1086}
 {"ts": "2026-12-01T06:59:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24163645}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5249697833333333}]}
+{"ts": "2026-12-01T07:12:22Z", "model": "openai", "thought": "我需要确认最近修复是否真正进入运行路径，而不是只让检查与记录看起来完整。", "material_len": 1082}
