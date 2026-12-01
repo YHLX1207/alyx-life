@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T18:46:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19922408333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4492240833333333}]}
 {"ts": "2026-11-30T18:59:12Z", "model": "openai", "thought": "我现在最该弄清楚：连续修复维护问题，为什么仍没有带来新的决策？", "material_len": 1094}
 {"ts": "2026-11-30T18:59:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22418556666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5075189}]}
 {"ts": "2026-11-30T19:12:33Z", "model": "openai", "thought": "我最该关注的是：维护发现仍集中在工具链边缘，核心产物是否可靠还缺少独立验证。", "material_len": 1082}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T19:26:14Z", "model": "openai", "thought": "我该确认站外链上传的重试修复是否落地并覆盖故障场景，避免 CI 再次静默落后。", "material_len": 1091}
 {"ts": "2026-12-01T19:26:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25680168333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5568016833333334}]}
 {"ts": "2026-12-01T19:39:37Z", "model": "openai", "thought": "我还不知道站外链上传的重试修复是否覆盖故障场景，这是眼下最该核实的盲点。", "material_len": 1090}
+{"ts": "2026-12-01T19:39:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18585653333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4191898666666667}]}
