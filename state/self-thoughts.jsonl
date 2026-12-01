@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T07:40:22Z", "model": "openai", "thought": "我还没有证据确认站外链上传重试已恢复，最该追踪它是否真正成功，而非只在 CI 中看似通过。", "material_len": 1082}
 {"ts": "2026-11-30T07:40:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2472500333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5305833666666666}]}
 {"ts": "2026-11-30T07:53:38Z", "model": "openai", "thought": "我仍缺少站外链上传重试已恢复的证据，下一步该核实它是否真正成功。", "material_len": 1096}
 {"ts": "2026-11-30T07:53:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18389126666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.40055793333333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T05:39:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22307161666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45640495}]}
 {"ts": "2026-12-01T05:52:30Z", "model": "openai", "thought": "我该追查决策停滞是否源于只修复工具链、没有把发现转化为新的判断；这次仍无新发现。", "material_len": 1089}
 {"ts": "2026-12-01T05:52:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19013905}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44013905}]}
+{"ts": "2026-12-01T06:05:44Z", "model": "openai", "thought": "我该查明连续修补校验链为何仍没带来新判断；这次没有新发现。", "material_len": 1091}
