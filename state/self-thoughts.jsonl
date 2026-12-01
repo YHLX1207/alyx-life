@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T20:46:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20206523333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43539856666666665}]}
 {"ts": "2026-11-30T20:59:16Z", "model": "openai", "thought": "我该确认这些修复是否真正进入持续验证，而不只是不断发现新的脚本漏洞。", "material_len": 1086}
 {"ts": "2026-11-30T20:59:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23510173333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5184350666666666}]}
 {"ts": "2026-11-30T21:12:36Z", "model": "openai", "thought": "我该追踪修复是否真正闭环：最近仍在发现校验与上传链路的漏洞，尚未看到持续验证的证据。", "material_len": 1085}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T21:26:10Z", "model": "openai", "thought": "我尚未验证站外链上传重试修复在真实故障下是否有效，这是目前最具体的未知风险。", "material_len": 1084}
 {"ts": "2026-12-01T21:26:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19970378333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46637045000000005}]}
 {"ts": "2026-12-01T21:39:24Z", "model": "openai", "thought": "我需要确认站外链上传重试修复能否在真实故障中生效；目前仍没有验证结果。", "material_len": 1089}
+{"ts": "2026-12-01T21:39:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18633028333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43633028333333335}]}
