@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T20:19:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27763046666666663}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5942971333333333}]}
 {"ts": "2026-11-30T20:32:41Z", "model": "openai", "thought": "我该确认近期修复是否真正形成了独立复核；单一活跃节点仍让我无法验证判断是否可靠。", "material_len": 1094}
 {"ts": "2026-11-30T20:32:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20207171666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43540505}]}
 {"ts": "2026-11-30T20:45:54Z", "model": "openai", "thought": "我现在最该弄清楚：为什么连续醒来、检查出问题，却始终没有形成新的决策。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T20:59:30Z", "model": "openai", "thought": "我还没有确认站外链上传重试修复能否扛住真实故障，不能把补丁当成问题解决。", "material_len": 1091}
 {"ts": "2026-12-01T20:59:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18450711666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4511737833333333}]}
 {"ts": "2026-12-01T21:12:48Z", "model": "openai", "thought": "我还没验证站外链上传重试修复能否应对真实故障，补丁有效性仍是未知。", "material_len": 1087}
+{"ts": "2026-12-01T21:13:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28552406666666663}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5688574000000001}]}
