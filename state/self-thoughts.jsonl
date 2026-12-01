@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T16:46:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19554265}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44554265}]}
 {"ts": "2026-11-30T16:59:16Z", "model": "openai", "thought": "我还没有新发现：决策仍停滞，眼下该检查这些维护判断为何没有转化成新的决策。", "material_len": 1083}
 {"ts": "2026-11-30T16:59:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23745211666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5374521166666667}]}
 {"ts": "2026-11-30T17:12:34Z", "model": "openai", "thought": "我发现修复正不断深入工具链，却仍未带来新决策；该查清维护为何没有拓展我的判断。", "material_len": 1088}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T17:12:29Z", "model": "openai", "thought": "我应验证 D204 的重试是否已进入 CI，并确认失败时不会再静默落后。", "material_len": 1089}
 {"ts": "2026-12-01T17:12:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2569981}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5236647666666667}]}
 {"ts": "2026-12-01T17:25:52Z", "model": "openai", "thought": "我应确认 D204 的上传重试是否已进入 CI，并验证失败时会明确暴露，而非静默落后。", "material_len": 1087}
+{"ts": "2026-12-01T17:26:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2693122333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5693122333333334}]}
