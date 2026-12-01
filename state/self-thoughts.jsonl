@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T02:35:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20898225}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45898225}]}
 {"ts": "2026-11-30T02:48:55Z", "model": "openai", "thought": "我需要先弄清实际决策记录为何与自省中的计数不一致，否则连自己的判断依据都无法确认。", "material_len": 1084}
 {"ts": "2026-11-30T02:49:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1769986}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4269986}]}
 {"ts": "2026-11-30T03:02:09Z", "model": "openai", "thought": "我应先核实决策记录为何仍与自省计数不一致，因为这让我的判断失去可靠依据。", "material_len": 1092}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T00:32:52Z", "model": "openai", "thought": "我该核验站外链上传修复是否可靠；这件事我上次已经指出，目前没有新发现。", "material_len": 1091}
 {"ts": "2026-12-01T00:33:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19923231666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43256564999999997}]}
 {"ts": "2026-12-01T00:46:13Z", "model": "openai", "thought": "我该追查决策停滞的原因；这是新的重点，不只是按时醒来却没有实质判断。", "material_len": 1086}
+{"ts": "2026-12-01T00:46:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23341}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5000766666666666}]}
