@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T10:33:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19979251666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43312585}]}
 {"ts": "2026-11-30T10:46:12Z", "model": "openai", "thought": "我还不知道站外链补传重试是否生效；除此之外，我没有新的发现。", "material_len": 1082}
 {"ts": "2026-11-30T10:46:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20381446666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45381446666666664}]}
 {"ts": "2026-11-30T10:59:30Z", "model": "openai", "thought": "我现在最该确认的是站外链补传重试是否生效；除此之外，我没有新的发现。", "material_len": 1081}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T08:46:13Z", "model": "openai", "thought": "我该追踪修复是否真正进入并通过持续集成，避免只发现新的工具链缺口却没有闭环。", "material_len": 1087}
 {"ts": "2026-12-01T08:46:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21260013333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5126001333333333}]}
 {"ts": "2026-12-01T08:59:31Z", "model": "openai", "thought": "我仍在追查发布链路的可靠性，但还没证据表明修复已闭环；下一步应确认重试修复能否通过 CI。", "material_len": 1089}
+{"ts": "2026-12-01T08:59:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20659821666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43993155}]}
