@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T15:11:31Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试仍未验证，眼下该先确认失败时是否能可靠重试。", "material_len": 1090}
 {"ts": "2026-12-01T15:11:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24156935}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.54156935}]}
 {"ts": "2026-12-01T15:24:50Z", "model": "openai", "thought": "我没有新发现：D204 的上传失败重试仍未验证，眼下最该确认失败时能否可靠重试。", "material_len": 1090}
 {"ts": "2026-12-01T15:25:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23469895}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48469895}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T14:08:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20325048333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45325048333333334}]}
 {"ts": "2026-12-02T14:21:11Z", "model": "openai", "thought": "我该关注决策记录与自省计数持续对不上；这次仍没有新发现，之前已指出过这个矛盾。", "material_len": 1101}
 {"ts": "2026-12-02T14:21:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30585226666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6391855999999999}]}
+{"ts": "2026-12-02T14:34:41Z", "model": "openai", "thought": "我该核实决策计数与实际记录为何对不上；这个矛盾我先前已指出，目前没有新发现。", "material_len": 1090}
