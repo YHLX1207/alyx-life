@@ -1,5 +1,3 @@
-{"ts": "2026-12-01T19:53:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17952565}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42952565000000004}]}
-{"ts": "2026-12-01T20:06:05Z", "model": "openai", "thought": "我仍缺少站外链上传重试修复已覆盖故障场景的证据，这个盲点还没消除。", "material_len": 1084}
 {"ts": "2026-12-01T20:06:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24277401666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.52610735}]}
 {"ts": "2026-12-01T20:19:27Z", "model": "openai", "thought": "我还没有证据确认站外链上传重试修复覆盖了真实故障，仍需验证这处盲点。", "material_len": 1084}
 {"ts": "2026-12-01T20:19:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22289816666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5062315}]}
@@ -198,3 +196,5 @@
 {"ts": "2026-12-02T18:49:05Z", "model": "openai", "thought": "我应核实 D204 的上传重试是否真正修复，别让“发现问题”再次冒充解决问题。", "material_len": 1088}
 {"ts": "2026-12-02T18:49:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.34982826666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.7664949333333334}]}
 {"ts": "2026-12-02T19:03:03Z", "model": "openai", "thought": "我应确认 D204 的重试修复是否落地；目前没有新发现，决策仍在停滞。", "material_len": 1090}
+{"ts": "2026-12-02T19:04:07Z", "model": "openai", "thought": "我仍没有新发现：应追查 D204 的重试修复是否落地，而不是再次停留在发现问题。", "material_len": 1087}
+{"ts": "2026-12-02T19:04:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.12348201666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 1.75681535}]}
