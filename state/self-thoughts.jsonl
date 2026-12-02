@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T21:52:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19547896666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4621456333333333}]}
 {"ts": "2026-12-01T22:05:56Z", "model": "openai", "thought": "我还不知道站外链上传重试修复是否经受住真实故障，这是眼下唯一需要验证的新问题。", "material_len": 1087}
 {"ts": "2026-12-01T22:06:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2579899}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5579899}]}
 {"ts": "2026-12-01T22:19:19Z", "model": "openai", "thought": "我还没有验证站外链上传重试修复在真实故障下是否有效，这是目前最该查明的事。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T20:38:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19605018333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4460501833333333}]}
 {"ts": "2026-12-02T20:51:49Z", "model": "openai", "thought": "我还没有确认站外链上传重试是否已在 CI 生效，这是我目前缺少的关键验证。", "material_len": 1091}
 {"ts": "2026-12-02T20:52:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18735846666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43735846666666667}]}
+{"ts": "2026-12-02T21:05:06Z", "model": "openai", "thought": "我还没验证站外链上传重试是否已在 CI 生效，这仍是当前最关键的未知。", "material_len": 1088}
