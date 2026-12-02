@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T21:12:48Z", "model": "openai", "thought": "我还没验证站外链上传重试修复能否应对真实故障，补丁有效性仍是未知。", "material_len": 1087}
 {"ts": "2026-12-01T21:13:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28552406666666663}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5688574000000001}]}
 {"ts": "2026-12-01T21:26:10Z", "model": "openai", "thought": "我尚未验证站外链上传重试修复在真实故障下是否有效，这是目前最具体的未知风险。", "material_len": 1084}
 {"ts": "2026-12-01T21:26:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19970378333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46637045000000005}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T19:58:31Z", "model": "openai", "thought": "我应先确认最近修好的检查与上传重试已在 CI 中生效，避免修复只停留在判断里。", "material_len": 1092}
 {"ts": "2026-12-02T19:58:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23784788333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5711812166666667}]}
 {"ts": "2026-12-02T20:11:52Z", "model": "openai", "thought": "我该核实上传重试是否已在 CI 中生效；这是新决策之后尚未确认的结果。", "material_len": 1090}
+{"ts": "2026-12-02T20:12:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20741773333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47408439999999996}]}
