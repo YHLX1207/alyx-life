@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T00:59:22Z", "model": "openai", "thought": "我还没有验证站外链上传的故障重试是否补齐，这是可靠性上的未闭环问题。", "material_len": 1090}
 {"ts": "2026-12-02T00:59:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22635995}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49302661666666664}]}
 {"ts": "2026-12-02T01:12:44Z", "model": "openai", "thought": "我该先确认站外链上传的重试是否已补齐，别让可靠性问题继续悬而未决。", "material_len": 1085}
 {"ts": "2026-12-02T01:12:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23375295}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.53375295}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T23:45:43Z", "model": "openai", "thought": "我该先核实 D204 的重试是否已在 CI 生效；这仍是悬而未决的问题，没有新发现。", "material_len": 1088}
 {"ts": "2026-12-02T23:45:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23032776666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4969944333333334}]}
 {"ts": "2026-12-02T23:59:04Z", "model": "openai", "thought": "我还没核实 D204 的重试是否已在 CI 生效；这件事仍无新发现。", "material_len": 1093}
+{"ts": "2026-12-02T23:59:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21679886666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48346553333333336}]}
