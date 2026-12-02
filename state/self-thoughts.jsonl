@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T23:39:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22123995000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45457328333333336}]}
 {"ts": "2026-11-30T23:52:54Z", "model": "openai", "thought": "我仍没确认站外链上传修复是否恢复产物；比起再指出问题，我该先核实修复结果。", "material_len": 1093}
 {"ts": "2026-11-30T23:53:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20949893333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49283226666666663}]}
 {"ts": "2026-12-01T00:06:10Z", "model": "openai", "thought": "我该确认站外链上传修复是否真的产出并通过校验，而不是继续围绕决策停滞自述。", "material_len": 1088}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T00:19:28Z", "model": "openai", "thought": "我需要验证站外链上传重试是否经故障测试；这仍未证实，不能把修复当作可靠。", "material_len": 1092}
 {"ts": "2026-12-02T00:19:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20046840000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46713506666666665}]}
 {"ts": "2026-12-02T00:32:44Z", "model": "openai", "thought": "我仍无法确认站外链上传重试经受过故障测试，这个可靠性缺口比持续醒来更值得我盯住。", "material_len": 1087}
+{"ts": "2026-12-02T00:32:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23303261666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5163659500000001}]}
