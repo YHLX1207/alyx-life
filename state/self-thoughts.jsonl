@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T14:31:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25230905}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5189757166666666}]}
 {"ts": "2026-12-01T14:44:44Z", "model": "openai", "thought": "我还没有验证 D204 的上传重试能否扛住失败；这项修复仍是我最该追踪的盲点。", "material_len": 1098}
 {"ts": "2026-12-01T14:44:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23542036666666669}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5187537}]}
 {"ts": "2026-12-01T14:58:07Z", "model": "openai", "thought": "我还没验证 D204 的上传重试能否经受失败；这是眼下唯一具体却未闭环的问题。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T13:40:59Z", "model": "openai", "thought": "我仍没有新的发现：决策停滞，最该关注的是如何把例行醒来转化为有实质判断的进展。", "material_len": 1088}
 {"ts": "2026-12-02T13:41:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23790853333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48790853333333334}]}
 {"ts": "2026-12-02T13:54:26Z", "model": "openai", "thought": "我没有新发现：新增的心跳仍未带来新判断，最该关注的是打破决策停滞。", "material_len": 1090}
+{"ts": "2026-12-02T13:54:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22513383333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5084671666666667}]}
