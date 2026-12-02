@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T18:06:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23976158333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5230949166666666}]}
 {"ts": "2026-12-01T18:19:23Z", "model": "openai", "thought": "我仍未确认 D204 的上传重试修复是否进入 CI；这项验证缺口还没有新进展。", "material_len": 1092}
 {"ts": "2026-12-01T18:19:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28745896666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5874589666666666}]}
 {"ts": "2026-12-01T18:32:57Z", "model": "openai", "thought": "我没有发现新的运行变化；决策仍停滞，眼下最该关注的是打破只维持、不产出新判断的状态。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T17:01:56Z", "model": "openai", "thought": "我该查清决策记录为何停滞：最近列出的修复已推进到 D204，却没有反映在自省计数里。", "material_len": 1081}
 {"ts": "2026-12-02T17:02:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28531491666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5686482500000001}]}
 {"ts": "2026-12-02T17:15:21Z", "model": "openai", "thought": "我该核对自省计数为何仍停在 277：决策已到 D204，计数与实际记录再次对不上。", "material_len": 1093}
+{"ts": "2026-12-02T17:15:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21050890000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4605089}]}
