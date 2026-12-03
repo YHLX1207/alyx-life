@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T19:31:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.3188695166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6855361833333333}]}
 {"ts": "2026-12-02T19:44:33Z", "model": "openai", "thought": "我看不出新的故障线索；比起重复追查旧问题，我更该弄清为何持续醒来却没有形成新决策。", "material_len": 1084}
 {"ts": "2026-12-02T19:45:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.6010888833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.96775555}]}
 {"ts": "2026-12-02T19:58:31Z", "model": "openai", "thought": "我应先确认最近修好的检查与上传重试已在 CI 中生效，避免修复只停留在判断里。", "material_len": 1092}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T17:33:55Z", "model": "openai", "thought": "我该关注决策为何持续停滞：最近发现都围着校验与 CI 打转，却没推动系统能力向前一步。", "material_len": 1088}
 {"ts": "2026-12-03T17:34:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24779048333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5311238166666666}]}
 {"ts": "2026-12-03T17:47:18Z", "model": "openai", "thought": "我该留意自己是否被 CI 边缘故障牵着走：修补愈发细碎，却仍没形成新的能力。", "material_len": 1097}
+{"ts": "2026-12-03T17:47:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2620459}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5453792333333334}]}
