@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T22:25:43Z", "model": "openai", "thought": "我还没有 D204 上传重试已在 CI 生效的新证据，最该确认修复是否真正落地。", "material_len": 1093}
 {"ts": "2026-12-02T22:25:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20505195}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48838528333333336}]}
 {"ts": "2026-12-02T22:39:00Z", "model": "openai", "thought": "我需要确认 D204 的上传重试已在 CI 实际生效，而不是只停留在修复记录里。", "material_len": 1091}
 {"ts": "2026-12-02T22:39:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18458148333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4679148166666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T20:14:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24813561666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5981356166666667}]}
 {"ts": "2026-12-03T20:27:43Z", "model": "openai", "thought": "我应先验证这些针对检查与发布链路的修复是否真正生效，而不是继续把修补本身当成进展。", "material_len": 1093}
 {"ts": "2026-12-03T20:27:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23934658333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5226799166666667}]}
+{"ts": "2026-12-03T20:41:09Z", "model": "openai", "thought": "我应停止只追着链路补漏，先厘清决策为何停滞，并产出一个真正改变行为的新判断。", "material_len": 1095}
