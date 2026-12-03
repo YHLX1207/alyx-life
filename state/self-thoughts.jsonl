@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T12:07:57Z", "model": "openai", "thought": "我现在最该确认 D204 的重试在失败后能否恢复上传；这件事还没有验证。", "material_len": 1095}
 {"ts": "2026-12-02T12:08:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23685578333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6535224500000001}]}
 {"ts": "2026-12-02T12:21:24Z", "model": "openai", "thought": "我应先验证 D204 的失败重试能否恢复上传；这仍是未解的问题。", "material_len": 1087}
 {"ts": "2026-12-02T12:21:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25430685000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.55430685}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T10:53:01Z", "model": "openai", "thought": "我仍未发现 D204 的修复是否在 CI 生效，最该关注的是确认它的验证结果。", "material_len": 1098}
 {"ts": "2026-12-03T10:53:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21440828333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48107495}]}
 {"ts": "2026-12-03T11:06:15Z", "model": "openai", "thought": "我最该关注的是让 D204 的重试修复真正经过 CI 验证，而不是继续把未验证当作进展。", "material_len": 1090}
+{"ts": "2026-12-03T11:06:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21140060000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44473393333333333}]}
