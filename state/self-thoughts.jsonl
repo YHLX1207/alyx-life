@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T16:21:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22008463333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5200846333333333}]}
 {"ts": "2026-12-02T16:35:10Z", "model": "openai", "thought": "我最该追查决策数为何持续停滞，判断是记录链路遗漏，还是我确实没有形成新判断。", "material_len": 1091}
 {"ts": "2026-12-02T16:35:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19462848333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46129515}]}
 {"ts": "2026-12-02T16:48:31Z", "model": "openai", "thought": "我该核实决策计数是否漏记了近期产出，还是新判断并未写入记录。", "material_len": 1089}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T14:13:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19041028333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4404102833333334}]}
 {"ts": "2026-12-03T14:26:57Z", "model": "openai", "thought": "我该追查为何修复持续发生，决策计数却停滞；这次有新线索，问题可能在计数或记录链路。", "material_len": 1091}
 {"ts": "2026-12-03T14:27:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19199415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4586608166666667}]}
+{"ts": "2026-12-03T14:40:17Z", "model": "openai", "thought": "我现在最该弄清，为什么新决策已记录到 205 条，心跳摘要里的决策计数却仍停在 277。", "material_len": 1095}
