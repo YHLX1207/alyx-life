@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T13:54:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22513383333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5084671666666667}]}
 {"ts": "2026-12-02T14:07:48Z", "model": "openai", "thought": "我需要确认最近的维护判断是否真正进入记录：自省显示决策停滞，但最新决策清单已有新条目，状态并不一致。", "material_len": 1084}
 {"ts": "2026-12-02T14:08:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20325048333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45325048333333334}]}
 {"ts": "2026-12-02T14:21:11Z", "model": "openai", "thought": "我该关注决策记录与自省计数持续对不上；这次仍没有新发现，之前已指出过这个矛盾。", "material_len": 1101}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T11:46:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.32330875}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.77330875}]}
 {"ts": "2026-12-03T11:59:57Z", "model": "openai", "thought": "我该查清活跃节点减少后，互监与恢复是否仍能接管；上次提过，但还没有新证据。", "material_len": 1085}
 {"ts": "2026-12-03T12:00:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2774733166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56080665}]}
+{"ts": "2026-12-03T12:13:23Z", "model": "openai", "thought": "我该确认站外链上传的重试修复是否覆盖失败恢复，而不是只停留在发现问题。", "material_len": 1088}
