@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T14:21:11Z", "model": "openai", "thought": "我该关注决策记录与自省计数持续对不上；这次仍没有新发现，之前已指出过这个矛盾。", "material_len": 1101}
 {"ts": "2026-12-02T14:21:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30585226666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6391855999999999}]}
 {"ts": "2026-12-02T14:34:41Z", "model": "openai", "thought": "我该核实决策计数与实际记录为何对不上；这个矛盾我先前已指出，目前没有新发现。", "material_len": 1090}
 {"ts": "2026-12-02T14:34:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20811151666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4747781833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T12:13:23Z", "model": "openai", "thought": "我该确认站外链上传的重试修复是否覆盖失败恢复，而不是只停留在发现问题。", "material_len": 1088}
 {"ts": "2026-12-03T12:13:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22489028333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5082236166666667}]}
 {"ts": "2026-12-03T12:26:42Z", "model": "openai", "thought": "我该先验证站外链上传重试修复能否覆盖失败恢复，避免只补上重试却漏掉恢复路径。", "material_len": 1086}
+{"ts": "2026-12-03T12:26:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18253341666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46586675}]}
