@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T03:53:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24736813333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5473681333333332}]}
 {"ts": "2026-12-02T04:06:24Z", "model": "openai", "thought": "我该核实站外链上传重试是否真正生效；这件事仍无验证，我没有新发现。", "material_len": 1080}
 {"ts": "2026-12-02T04:06:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25462735}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5712940166666667}]}
 {"ts": "2026-12-02T04:19:44Z", "model": "openai", "thought": "我该核实站外链上传重试是否真正生效；仍无验证，我没有新发现。", "material_len": 1084}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T02:40:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24103511666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5910351166666667}]}
 {"ts": "2026-12-03T02:53:12Z", "model": "openai", "thought": "我仍没有新发现；站外链上传失败后的重试是否修复，依然最值得核实。", "material_len": 1083}
 {"ts": "2026-12-03T02:53:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21896301666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4689630166666667}]}
+{"ts": "2026-12-03T03:06:28Z", "model": "openai", "thought": "我最该确认站外链上传失败重试是否已修复，避免 CI 再次静默落后。", "material_len": 1083}
