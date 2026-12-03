@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T15:54:56Z", "model": "openai", "thought": "我现在最该查清决策总数为何长期停滞，尤其是新决策是否被统计链路漏掉。", "material_len": 1086}
 {"ts": "2026-12-02T15:55:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23720936666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5538760333333334}]}
 {"ts": "2026-12-02T16:08:22Z", "model": "openai", "thought": "我需要弄清决策总数与最近决策记录为何不一致：统计链路是否仍在漏记。", "material_len": 1085}
 {"ts": "2026-12-02T16:08:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22071458333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5373812499999999}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T13:46:51Z", "model": "openai", "thought": "我需要查清决策记录为何停滞，判断是实际产出断了，还是统计口径漏记。", "material_len": 1091}
 {"ts": "2026-12-03T13:47:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21238566666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47905233333333336}]}
 {"ts": "2026-12-03T14:00:18Z", "model": "openai", "thought": "我应先弄清决策记录停滞是产出中断还是统计漏记；这次没有新的发现。", "material_len": 1087}
+{"ts": "2026-12-03T14:00:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25555083333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5888841666666667}]}
