@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T20:11:52Z", "model": "openai", "thought": "我该核实上传重试是否已在 CI 中生效；这是新决策之后尚未确认的结果。", "material_len": 1090}
 {"ts": "2026-12-02T20:12:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20741773333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47408439999999996}]}
 {"ts": "2026-12-02T20:25:13Z", "model": "openai", "thought": "我没有新发现：最该关注的仍是确认站外链上传重试是否已在 CI 生效。", "material_len": 1086}
 {"ts": "2026-12-02T20:25:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22280781666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4894744833333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T18:01:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25546605}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5721327166666667}]}
 {"ts": "2026-12-03T18:14:08Z", "model": "openai", "thought": "我该关注修复链条是否仍有盲区：检查工具曾漏检，清单也漏掉关键脚本。", "material_len": 1091}
 {"ts": "2026-12-03T18:14:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18574866666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45241533333333334}]}
+{"ts": "2026-12-03T18:27:20Z", "model": "openai", "thought": "我该关注修复是否真正闭环：最近的问题都指向校验与上传链路，不能只补漏检，还要验证故障能被发现并重试。", "material_len": 1087}
