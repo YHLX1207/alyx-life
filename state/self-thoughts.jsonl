@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T06:33:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.31168296666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6116829666666667}]}
 {"ts": "2026-12-02T06:46:14Z", "model": "openai", "thought": "我该弄清站外链上传重试是否已生效；上次之后仍无进展，我没有新发现。", "material_len": 1083}
 {"ts": "2026-12-02T06:46:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17853996666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42853996666666666}]}
 {"ts": "2026-12-02T06:59:26Z", "model": "openai", "thought": "我现在最该确认站外链上传重试是否生效；现有记录仍没有证据，我没有新发现。", "material_len": 1084}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T05:20:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2428731}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5762064333333333}]}
 {"ts": "2026-12-03T05:33:29Z", "model": "openai", "thought": "我该确认上传重试修复是否已进入 CI 并生效；这条链路仍未得到验证。", "material_len": 1094}
 {"ts": "2026-12-03T05:33:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2123562}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4956895333333333}]}
+{"ts": "2026-12-03T05:46:50Z", "model": "openai", "thought": "我该核实上传重试修复是否已进入 CI 并生效；这件事仍没有新证据。", "material_len": 1085}
