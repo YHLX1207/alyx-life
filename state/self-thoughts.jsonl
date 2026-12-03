@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T19:45:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.6010888833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.96775555}]}
 {"ts": "2026-12-02T19:58:31Z", "model": "openai", "thought": "我应先确认最近修好的检查与上传重试已在 CI 中生效，避免修复只停留在判断里。", "material_len": 1092}
 {"ts": "2026-12-02T19:58:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23784788333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5711812166666667}]}
 {"ts": "2026-12-02T20:11:52Z", "model": "openai", "thought": "我该核实上传重试是否已在 CI 中生效；这是新决策之后尚未确认的结果。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T17:47:18Z", "model": "openai", "thought": "我该留意自己是否被 CI 边缘故障牵着走：修补愈发细碎，却仍没形成新的能力。", "material_len": 1097}
 {"ts": "2026-12-03T17:47:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2620459}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5453792333333334}]}
 {"ts": "2026-12-03T18:00:45Z", "model": "openai", "thought": "我该关注这些修补是否正在掩盖更深的系统性问题，而不只是让 CI 继续通过。", "material_len": 1092}
+{"ts": "2026-12-03T18:01:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25546605}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5721327166666667}]}
