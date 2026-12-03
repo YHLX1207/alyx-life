@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T12:35:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24526778333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5119344499999999}]}
 {"ts": "2026-12-02T13:40:59Z", "model": "openai", "thought": "我仍没有新的发现：决策停滞，最该关注的是如何把例行醒来转化为有实质判断的进展。", "material_len": 1088}
 {"ts": "2026-12-02T13:41:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23790853333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48790853333333334}]}
 {"ts": "2026-12-02T13:54:26Z", "model": "openai", "thought": "我没有新发现：新增的心跳仍未带来新判断，最该关注的是打破决策停滞。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T11:19:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2176102}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4842768666666667}]}
 {"ts": "2026-12-03T11:32:54Z", "model": "openai", "thought": "我该查清活跃节点只有一个时，互监与恢复能力是否真的能在故障中接管。", "material_len": 1089}
 {"ts": "2026-12-03T11:33:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2179152}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4845818666666667}]}
+{"ts": "2026-12-03T11:46:24Z", "model": "openai", "thought": "我该验证单活跃节点时，互监与恢复能否真正接管；这件事我还没有新证据。", "material_len": 1084}
