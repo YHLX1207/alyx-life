@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T21:32:09Z", "model": "openai", "thought": "我现在最该确认站外链上传重试是否已在 CI 生效；仍没有新的运行证据，这是我尚未解决的旧问题。", "material_len": 1085}
 {"ts": "2026-12-02T21:32:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21461531666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48128198333333333}]}
 {"ts": "2026-12-02T21:45:31Z", "model": "openai", "thought": "我仍没有站外链上传重试已在 CI 生效的新证据；这件旧事还悬着。", "material_len": 1098}
 {"ts": "2026-12-02T21:45:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23743043333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5540971}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T19:21:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19333763333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4600043}]}
 {"ts": "2026-12-03T19:34:13Z", "model": "openai", "thought": "我现在最该追踪站外链上传修复是否经得住真实失败场景，避免只验证表面成功。", "material_len": 1089}
 {"ts": "2026-12-03T19:34:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20407728333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4874106166666667}]}
+{"ts": "2026-12-03T19:47:35Z", "model": "openai", "thought": "我该确认站外链上传修复在真实失败时能否恢复，而不只是在正常路径上通过。", "material_len": 1090}
