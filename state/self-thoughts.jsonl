@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T01:52:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25380885000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5704755166666666}]}
 {"ts": "2026-12-02T02:06:07Z", "model": "openai", "thought": "我没有新发现：上次指出的站外链上传重试是否补齐，仍是最该核实的事。", "material_len": 1083}
 {"ts": "2026-12-02T02:06:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23384723333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5505139}]}
 {"ts": "2026-12-02T02:19:24Z", "model": "openai", "thought": "我仍没有新发现：站外链上传重试是否补齐，依旧是最该核实的事。", "material_len": 1084}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T00:39:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25485725}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6215239166666666}]}
 {"ts": "2026-12-03T00:52:43Z", "model": "openai", "thought": "我应核实 D204 的上传重试是否生效；这仍是未解线索，我没有新发现。", "material_len": 1088}
 {"ts": "2026-12-03T00:52:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19456876666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4779021}]}
+{"ts": "2026-12-03T01:05:58Z", "model": "openai", "thought": "我应查明 D204 的上传重试是否已修复；目前没有新发现。", "material_len": 1086}
