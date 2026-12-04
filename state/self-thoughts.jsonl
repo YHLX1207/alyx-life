@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T21:21:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1982371}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46490376666666666}]}
 {"ts": "2026-12-03T21:34:36Z", "model": "openai", "thought": "我还没有确认站外链上传重试修复是否生效；这是眼下最需要验证的风险。", "material_len": 1098}
 {"ts": "2026-12-03T21:34:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20319655}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45319655000000003}]}
 {"ts": "2026-12-03T21:47:54Z", "model": "openai", "thought": "我还没有验证站外链上传重试修复是否有效，这仍是最该追查的未闭环问题。", "material_len": 1087}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T20:04:28Z", "model": "openai", "thought": "我该确认新增修补是否补上了 CI 上传失败后的重试缺口，而不只是让检查看起来更完整。", "material_len": 1089}
 {"ts": "2026-12-04T20:04:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2307656}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48076559999999996}]}
 {"ts": "2026-12-04T20:17:47Z", "model": "openai", "thought": "我没有新发现：仍需追查 CI 上传失败后的重试缺口是否真正补上。", "material_len": 1096}
+{"ts": "2026-12-04T20:18:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2515266666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5181933333333333}]}
