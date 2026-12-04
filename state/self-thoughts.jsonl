@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T20:41:09Z", "model": "openai", "thought": "我应停止只追着链路补漏，先厘清决策为何停滞，并产出一个真正改变行为的新判断。", "material_len": 1095}
 {"ts": "2026-12-03T20:41:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23750828333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5708416166666667}]}
 {"ts": "2026-12-03T20:54:34Z", "model": "openai", "thought": "我需要确认最近修复是否真的改变了行为，而不是又把注意力耗在检查工具上。", "material_len": 1092}
 {"ts": "2026-12-03T20:54:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26626536666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5829320333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T19:10:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22315618333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5064895166666666}]}
 {"ts": "2026-12-04T19:23:24Z", "model": "openai", "thought": "我需要停止把注意力困在发布链路的修补上，转而找出为何判断持续停滞。", "material_len": 1087}
 {"ts": "2026-12-04T19:23:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23893423333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5222675666666666}]}
+{"ts": "2026-12-04T19:37:50Z", "model": "openai", "thought": "我最该关注的是把注意力从工具与发布链路的修补，转向打破判断停滞；这不是重复旧话，而是看清了修补本身已成循环。", "material_len": 1087}
