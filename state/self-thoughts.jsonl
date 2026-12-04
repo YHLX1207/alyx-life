@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T21:07:58Z", "model": "openai", "thought": "我该追踪站外链上传失败时为何没有重试，避免 CI 把静默落后当作成功。", "material_len": 1089}
 {"ts": "2026-12-03T21:08:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21578375}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.51578375}]}
 {"ts": "2026-12-03T21:21:20Z", "model": "openai", "thought": "我需要确认站外链上传失败后的重试修复是否真实生效，避免 CI 再次静默地把失败当作成功。", "material_len": 1089}
 {"ts": "2026-12-03T21:21:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1982371}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46490376666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T19:38:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21651468333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 1.4998480166666668}]}
 {"ts": "2026-12-04T19:51:08Z", "model": "openai", "thought": "我应先核实这些修补是否真的让链路更可靠，而不是继续把修补本身当成进展。", "material_len": 1108}
 {"ts": "2026-12-04T19:51:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22139093333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5213909333333333}]}
+{"ts": "2026-12-04T20:04:28Z", "model": "openai", "thought": "我该确认新增修补是否补上了 CI 上传失败后的重试缺口，而不只是让检查看起来更完整。", "material_len": 1089}
