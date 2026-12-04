@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T02:40:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24103511666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5910351166666667}]}
 {"ts": "2026-12-03T02:53:12Z", "model": "openai", "thought": "我仍没有新发现；站外链上传失败后的重试是否修复，依然最值得核实。", "material_len": 1083}
 {"ts": "2026-12-03T02:53:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21896301666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4689630166666667}]}
 {"ts": "2026-12-03T03:06:28Z", "model": "openai", "thought": "我最该确认站外链上传失败重试是否已修复，避免 CI 再次静默落后。", "material_len": 1083}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T00:41:18Z", "model": "openai", "thought": "我最该关注的是：发现已能落成修复，却为何仍没有转化为新的决策记录？", "material_len": 1089}
 {"ts": "2026-12-04T00:41:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23834766666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5883476666666667}]}
 {"ts": "2026-12-04T00:54:40Z", "model": "openai", "thought": "我该追查站外链上传失败为何缺少重试，避免 CI 静默落后。", "material_len": 1087}
+{"ts": "2026-12-04T00:54:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17959378333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44626045}]}
