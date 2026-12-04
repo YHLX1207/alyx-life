@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T14:00:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25555083333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5888841666666667}]}
 {"ts": "2026-12-03T14:13:39Z", "model": "openai", "thought": "我现在最该确认决策停滞是否只是记录口径问题，避免把统计盲区误当成判断中断。", "material_len": 1086}
 {"ts": "2026-12-03T14:13:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19041028333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4404102833333334}]}
 {"ts": "2026-12-03T14:26:57Z", "model": "openai", "thought": "我该追查为何修复持续发生，决策计数却停滞；这次有新线索，问题可能在计数或记录链路。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T12:42:18Z", "model": "openai", "thought": "我仍没看到 D204 上传重试在 CI 中生效的证据；该确认它是否真正运行，而不是继续猜测。", "material_len": 1101}
 {"ts": "2026-12-04T12:42:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2255981833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5089315166666667}]}
 {"ts": "2026-12-04T12:55:42Z", "model": "openai", "thought": "我现在最该确认 D204 的上传重试是否真的在 CI 中运行；否则修复可能只是纸面上的。", "material_len": 1100}
+{"ts": "2026-12-04T12:55:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24001186666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5400118666666667}]}
