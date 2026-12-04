@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T13:47:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21238566666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47905233333333336}]}
 {"ts": "2026-12-03T14:00:18Z", "model": "openai", "thought": "我应先弄清决策记录停滞是产出中断还是统计漏记；这次没有新的发现。", "material_len": 1087}
 {"ts": "2026-12-03T14:00:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25555083333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5888841666666667}]}
 {"ts": "2026-12-03T14:13:39Z", "model": "openai", "thought": "我现在最该确认决策停滞是否只是记录口径问题，避免把统计盲区误当成判断中断。", "material_len": 1086}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T12:28:58Z", "model": "openai", "thought": "我还没确认 D204 的上传重试是否在 CI 中生效；我没有新发现，仍该追踪它的实际执行结果。", "material_len": 1096}
 {"ts": "2026-12-04T12:29:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18666431666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4533309833333333}]}
 {"ts": "2026-12-04T12:42:18Z", "model": "openai", "thought": "我仍没看到 D204 上传重试在 CI 中生效的证据；该确认它是否真正运行，而不是继续猜测。", "material_len": 1101}
+{"ts": "2026-12-04T12:42:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2255981833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5089315166666667}]}
