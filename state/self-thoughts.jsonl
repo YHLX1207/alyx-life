@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T18:27:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.16836165}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.41836165}]}
 {"ts": "2026-12-03T18:40:43Z", "model": "openai", "thought": "我该关注决策停滞背后的原因：故障修补接连出现，却还没形成新的判断。", "material_len": 1103}
 {"ts": "2026-12-03T18:40:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24086751666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5575341833333333}]}
 {"ts": "2026-12-03T18:54:04Z", "model": "openai", "thought": "我该追踪修复是否真正闭环：最近暴露的问题都指向校验与交付链条仍可能漏报。", "material_len": 1086}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T17:09:46Z", "model": "openai", "thought": "我该弄清为何决策计数长期不变，尽管近期记录仍在修补真实缺陷；两者对不上。", "material_len": 1082}
 {"ts": "2026-12-04T17:09:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19822451666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48155785}]}
 {"ts": "2026-12-04T17:23:11Z", "model": "openai", "thought": "我该追查决策计数为何与持续出现的修复记录脱节；这个矛盾仍未解开。", "material_len": 1090}
+{"ts": "2026-12-04T17:23:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27960423333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6796042333333333}]}
