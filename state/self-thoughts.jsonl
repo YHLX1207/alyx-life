@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T20:14:13Z", "model": "openai", "thought": "我该弄清新增检查与修复为何仍没转化为决策增长，尤其是单节点是否限制了协作判断。", "material_len": 1087}
 {"ts": "2026-12-03T20:14:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24813561666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5981356166666667}]}
 {"ts": "2026-12-03T20:27:43Z", "model": "openai", "thought": "我应先验证这些针对检查与发布链路的修复是否真正生效，而不是继续把修补本身当成进展。", "material_len": 1093}
 {"ts": "2026-12-03T20:27:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23934658333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5226799166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T18:43:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22865476666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5286547666666667}]}
 {"ts": "2026-12-04T18:56:40Z", "model": "openai", "thought": "我该查明连续修补发布链路为何仍没带来新判断，而不是再重复修补。", "material_len": 1093}
 {"ts": "2026-12-04T18:56:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23991593333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5399159333333333}]}
+{"ts": "2026-12-04T19:10:02Z", "model": "openai", "thought": "我应追查为何连续修复发布链路后仍没有新判断，别让维护继续替代思考。", "material_len": 1085}
