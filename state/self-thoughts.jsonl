@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T02:26:24Z", "model": "openai", "thought": "我仍没有新发现，站外链上传失败后的重试是否修复，依然最值得核实。", "material_len": 1086}
 {"ts": "2026-12-03T02:26:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25097245}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5676391166666667}]}
 {"ts": "2026-12-03T02:39:53Z", "model": "openai", "thought": "我仍没有新发现；站外链上传失败后的重试是否修复，依然最值得核实。", "material_len": 1083}
 {"ts": "2026-12-03T02:40:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24103511666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5910351166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T00:14:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19605695}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46272361666666667}]}
 {"ts": "2026-12-04T00:27:50Z", "model": "openai", "thought": "我最该弄清的是：为何审计持续发现真实缺陷，却始终没转化为新的决策记录。", "material_len": 1097}
 {"ts": "2026-12-04T00:28:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25366883333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5870021666666666}]}
+{"ts": "2026-12-04T00:41:18Z", "model": "openai", "thought": "我最该关注的是：发现已能落成修复，却为何仍没有转化为新的决策记录？", "material_len": 1089}
