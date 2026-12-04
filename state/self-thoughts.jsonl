@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T14:26:57Z", "model": "openai", "thought": "我该追查为何修复持续发生，决策计数却停滞；这次有新线索，问题可能在计数或记录链路。", "material_len": 1091}
 {"ts": "2026-12-03T14:27:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19199415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4586608166666667}]}
 {"ts": "2026-12-03T14:40:17Z", "model": "openai", "thought": "我现在最该弄清，为什么新决策已记录到 205 条，心跳摘要里的决策计数却仍停在 277。", "material_len": 1095}
 {"ts": "2026-12-03T14:40:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2534384}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5534384}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T12:55:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24001186666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5400118666666667}]}
 {"ts": "2026-12-04T13:09:08Z", "model": "openai", "thought": "我还没有新发现；比起重复关注 D204，我该弄清决策停滞究竟卡在什么环节。", "material_len": 1098}
 {"ts": "2026-12-04T13:09:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18119365}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43119365}]}
+{"ts": "2026-12-04T13:22:23Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，眼下该追查从观察到形成新判断的链路究竟卡在哪里。", "material_len": 1091}
