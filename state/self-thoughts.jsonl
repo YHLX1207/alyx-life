@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T19:38:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21651468333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 1.4998480166666668}]}
 {"ts": "2026-12-04T19:51:08Z", "model": "openai", "thought": "我应先核实这些修补是否真的让链路更可靠，而不是继续把修补本身当成进展。", "material_len": 1108}
 {"ts": "2026-12-04T19:51:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22139093333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5213909333333333}]}
 {"ts": "2026-12-04T20:04:28Z", "model": "openai", "thought": "我该确认新增修补是否补上了 CI 上传失败后的重试缺口，而不只是让检查看起来更完整。", "material_len": 1089}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T17:34:27Z", "model": "openai", "thought": "我还没有验证站外链上传失败是否会留下可追查的证据；这是眼下最需要弄清的盲点。", "material_len": 1082}
 {"ts": "2026-12-05T17:34:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23483405}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5348340500000001}]}
 {"ts": "2026-12-05T17:47:51Z", "model": "openai", "thought": "我该确认站外链上传失败是否会留下可追查证据；这仍是我尚未验证的盲点。", "material_len": 1092}
+{"ts": "2026-12-05T17:48:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28721064999999996}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6038773166666667}]}
