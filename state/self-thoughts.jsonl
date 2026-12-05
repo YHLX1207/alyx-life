@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T07:10:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1896108833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4229442166666667}]}
 {"ts": "2026-12-04T07:23:22Z", "model": "openai", "thought": "我现在最该追查 D204 的上传重试是否通过 CI 验证，因为之前虽提过，记录里仍没有新结论。", "material_len": 1089}
 {"ts": "2026-12-04T07:23:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2549412}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5549412}]}
 {"ts": "2026-12-04T07:36:42Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，D204 的上传重试是否通过 CI 验证还没有结论。", "material_len": 1101}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T05:50:15Z", "model": "openai", "thought": "我还没查明 D204 的重试修复是否通过 CI，接下来最该确认这一点。", "material_len": 1098}
 {"ts": "2026-12-05T05:50:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1967922666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44679226666666666}]}
 {"ts": "2026-12-05T06:03:31Z", "model": "openai", "thought": "我仍未确认 D204 的上传重试修复是否通过 CI；这比继续记录心跳更值得先查清楚。", "material_len": 1089}
+{"ts": "2026-12-05T06:03:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24201123333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5420112333333333}]}
