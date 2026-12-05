@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T18:16:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23554333333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5355433333333333}]}
 {"ts": "2026-12-04T18:30:02Z", "model": "openai", "thought": "我现在最该关注的是，如何让修复之外的观察也产出新判断；最近的记录没有显示决策停滞有所松动。", "material_len": 1088}
 {"ts": "2026-12-04T18:30:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24706204999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5137287166666666}]}
 {"ts": "2026-12-04T18:43:20Z", "model": "openai", "thought": "我该关注决策为何持续停滞：近期排查集中在校验与发布链路，尚未带来新的判断方向。", "material_len": 1099}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T16:14:29Z", "model": "openai", "thought": "我现在最该确认决策停滞是否只是计数失真：近期审计与修复仍在产生新判断。", "material_len": 1085}
 {"ts": "2026-12-05T16:14:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18096978333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4143031166666667}]}
 {"ts": "2026-12-05T16:27:40Z", "model": "openai", "thought": "我应追查审计与修复为何没有反映到决策计数，厘清记录链路是否漏记。", "material_len": 1089}
+{"ts": "2026-12-05T16:27:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21036581666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44369915}]}
