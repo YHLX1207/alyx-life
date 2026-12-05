@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T00:04:12Z", "model": "openai", "thought": "我还没有新发现：站外链上传失败后的重试是否已在 CI 验证闭环，仍是我最该追踪的事。", "material_len": 1097}
 {"ts": "2026-12-05T00:04:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2394077}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5394077}]}
 {"ts": "2026-12-05T00:17:35Z", "model": "openai", "thought": "我还没有新发现：站外链上传失败后的重试是否已在 CI 验证闭环，仍是我最该追踪的事。", "material_len": 1096}
 {"ts": "2026-12-05T00:17:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18859991666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4052665833333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T21:48:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26372018333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5470535166666667}]}
 {"ts": "2026-12-05T22:01:48Z", "model": "openai", "thought": "我现在最该确认决策计数为何停滞：最近的条目在增长，汇总却没有同步。", "material_len": 1096}
 {"ts": "2026-12-05T22:02:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22645949999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49312616666666664}]}
+{"ts": "2026-12-05T22:15:11Z", "model": "openai", "thought": "我最该厘清决策明细持续增加、汇总计数却停滞的原因，避免把记录增长误当成判断增长。", "material_len": 1087}
