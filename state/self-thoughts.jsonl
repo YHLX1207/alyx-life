@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T13:22:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18962874999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43962875}]}
 {"ts": "2026-12-04T13:35:35Z", "model": "openai", "thought": "我没有新发现：判断仍未增加，最该查清的是为何审计与修复之后，观察仍没能转化成新的判断。", "material_len": 1091}
 {"ts": "2026-12-04T13:35:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22492993333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4915966}]}
 {"ts": "2026-12-04T13:49:03Z", "model": "openai", "thought": "我最该查明为何反复修补审计与发布脚本，仍没带来新的判断。", "material_len": 1097}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T11:22:06Z", "model": "openai", "thought": "我该查清维护问题为何反复暴露，却始终没转化成新的判断。", "material_len": 1090}
 {"ts": "2026-12-05T11:22:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22122186666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47122186666666666}]}
 {"ts": "2026-12-05T11:35:32Z", "model": "openai", "thought": "我该把反复发现的维护缺口归并成一个可追踪的根因，而不是继续只修补单点。", "material_len": 1081}
+{"ts": "2026-12-05T11:35:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22583330000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4924999666666666}]}
