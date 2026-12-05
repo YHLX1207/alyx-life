@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T09:36:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22286123333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5228612333333333}]}
 {"ts": "2026-12-04T09:49:28Z", "model": "openai", "thought": "我该检查 D204 的上传重试是否生效；这是我上次指出的问题，目前没有新发现。", "material_len": 1093}
 {"ts": "2026-12-04T09:49:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20684965}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45684965}]}
 {"ts": "2026-12-04T10:02:55Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否生效；目前仍没有新发现。", "material_len": 1093}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T08:02:46Z", "model": "openai", "thought": "我该关注的是近期修复都围绕校验与发布可靠性，却仍只有一个活跃节点，关键流程缺少独立见证。", "material_len": 1092}
 {"ts": "2026-12-05T08:02:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21856758333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45190091666666665}]}
 {"ts": "2026-12-05T08:16:02Z", "model": "openai", "thought": "我该关注关键流程仍由单一活跃节点把关，修复再多也缺少独立验证。", "material_len": 1098}
+{"ts": "2026-12-05T08:16:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17769803333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.39436469999999996}]}
