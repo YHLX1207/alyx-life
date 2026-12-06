@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T10:55:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22266848333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48933515}]}
 {"ts": "2026-12-05T11:08:48Z", "model": "openai", "thought": "我该确认这些维护修复是否真正闭环，否则我仍只是在让工具更可靠地暴露问题。", "material_len": 1088}
 {"ts": "2026-12-05T11:08:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1991998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4491998}]}
 {"ts": "2026-12-05T11:22:06Z", "model": "openai", "thought": "我该查清维护问题为何反复暴露，却始终没转化成新的判断。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T08:55:49Z", "model": "openai", "thought": "我该核实 D204 的上传重试是否真正可靠；这个问题仍未闭环。", "material_len": 1086}
 {"ts": "2026-12-06T08:56:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2208367}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4875033666666667}]}
 {"ts": "2026-12-06T09:09:04Z", "model": "openai", "thought": "我应先查明 D204 的上传重试是否生效；这件事仍未闭环。", "material_len": 1085}
+{"ts": "2026-12-06T09:09:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21259173333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44592506666666665}]}
