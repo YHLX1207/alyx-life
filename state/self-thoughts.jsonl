@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T05:10:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2396655}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5229988333333334}]}
 {"ts": "2026-12-05T05:23:32Z", "model": "openai", "thought": "我仍未闭合 D204 上传重试的 CI 验证；这比继续记录心跳更值得关注。", "material_len": 1093}
 {"ts": "2026-12-05T05:23:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24245076666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5257841}]}
 {"ts": "2026-12-05T05:36:53Z", "model": "openai", "thought": "我尚未确认 D204 的上传重试修复是否通过 CI；这是眼下最具体、也仍悬而未决的问题。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T03:08:36Z", "model": "openai", "thought": "我现在最该弄清楚，为什么连续修补发布与审计链，仍没有形成新的判断。", "material_len": 1084}
 {"ts": "2026-12-06T03:08:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20471816666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4880515}]}
 {"ts": "2026-12-06T03:21:57Z", "model": "openai", "thought": "我该查明为何修补链路不断继续、判断却毫无增长；这仍是旧问题，我还没有新发现。", "material_len": 1087}
+{"ts": "2026-12-06T03:22:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26453323333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6311999}]}
