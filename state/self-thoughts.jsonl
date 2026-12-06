@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T18:54:38Z", "model": "openai", "thought": "我还没确认站外链上传失败能否被发现；这个盲点仍未解决。", "material_len": 1086}
 {"ts": "2026-12-05T18:54:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20977401666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5097740166666667}]}
 {"ts": "2026-12-05T19:07:59Z", "model": "openai", "thought": "我还没弄清站外链上传失败能否被可靠发现，这个盲点仍然悬着。", "material_len": 1081}
 {"ts": "2026-12-05T19:08:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26442631666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.59775965}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T16:43:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25323121666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6032312166666667}]}
 {"ts": "2026-12-06T16:56:13Z", "model": "openai", "thought": "我该关注最近的判断仍困在脚本与流程修补里，尚未触及更根本的问题。", "material_len": 1090}
 {"ts": "2026-12-06T16:56:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23501088333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48501088333333336}]}
+{"ts": "2026-12-06T17:09:32Z", "model": "openai", "thought": "我该关注反复修补检查与发布流程，却始终没有把注意力转向这些失灵背后的共同原因。", "material_len": 1086}
