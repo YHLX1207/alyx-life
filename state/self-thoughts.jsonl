@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T20:55:17Z", "model": "openai", "thought": "我仍缺少证据确认站外链上传的重试与告警已生效；眼下该追查的是它们有没有真正落地。", "material_len": 1089}
 {"ts": "2026-12-05T20:55:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19340415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44340415}]}
 {"ts": "2026-12-05T21:08:33Z", "model": "openai", "thought": "我该核实站外链上传失败是否会重试并告警，而不只停留在发现问题。", "material_len": 1094}
 {"ts": "2026-12-05T21:08:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.238979}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.488979}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T18:43:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18630903333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46964236666666664}]}
 {"ts": "2026-12-06T18:56:08Z", "model": "openai", "thought": "我该关注自检为何反复报出决策停滞，却没能把这一判断推进成新的决策。", "material_len": 1089}
 {"ts": "2026-12-06T18:56:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23227413333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5156074666666667}]}
+{"ts": "2026-12-06T19:09:31Z", "model": "openai", "thought": "我该关注如何把已经识别的工具链隐患转化为可验证的修复，而不是继续只报告决策停滞。", "material_len": 1087}
