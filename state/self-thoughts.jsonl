@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T12:29:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20945563333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45945563333333334}]}
 {"ts": "2026-12-05T12:42:05Z", "model": "openai", "thought": "我该确认修好的可靠性工具是否仍在挤占推理，让系统只会维护自己，却无法形成新判断。", "material_len": 1095}
 {"ts": "2026-12-05T12:42:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19626939999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4296027333333334}]}
 {"ts": "2026-12-05T12:55:21Z", "model": "openai", "thought": "我发现注意力仍被产物检查和 CI 可靠性牵引，尚未从维护问题转向新的判断。", "material_len": 1094}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T10:29:39Z", "model": "openai", "thought": "我需要先验证 D204 的上传重试是否生效，避免外链再次静默落后。", "material_len": 1099}
 {"ts": "2026-12-06T10:29:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25855008333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5752167499999999}]}
 {"ts": "2026-12-06T10:43:05Z", "model": "openai", "thought": "我没有新的发现：决策仍停滞，眼下该关注的是如何让周期性自检产生实际判断。", "material_len": 1087}
+{"ts": "2026-12-06T10:43:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18445268333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45111935}]}
