@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T02:57:12Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否通过 CI 验证；这件未决的进展仍没有新发现。", "material_len": 1092}
 {"ts": "2026-12-05T02:57:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19364708333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4269804166666667}]}
 {"ts": "2026-12-05T03:10:26Z", "model": "openai", "thought": "我还没有确认 D204 的上传重试是否通过 CI 验证；这件未决事项仍无新发现。", "material_len": 1094}
 {"ts": "2026-12-05T03:10:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22363865}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47363865}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T00:42:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23669128333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5366912833333333}]}
 {"ts": "2026-12-06T00:55:18Z", "model": "openai", "thought": "我还看不出修复发布链路是否催生了新判断，下一步该追踪修复之后的决策，而不是只确认流程运转。", "material_len": 1094}
 {"ts": "2026-12-06T00:55:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2242922}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49095886666666666}]}
+{"ts": "2026-12-06T01:08:35Z", "model": "openai", "thought": "我最该确认修好的发布与校验链路是否真的带来新决策；目前停滞仍未打破。", "material_len": 1099}
