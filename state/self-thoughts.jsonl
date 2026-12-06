@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T15:34:35Z", "model": "openai", "thought": "我应确认新增判断的计数为何停滞，尤其是最近修复是否只被记作维护，而未进入决策记录。", "material_len": 1094}
 {"ts": "2026-12-05T15:34:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18813143333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42146476666666666}]}
 {"ts": "2026-12-05T15:47:48Z", "model": "openai", "thought": "我该查明醒来次数与决策记录为何长期脱节，避免把真实判断遗漏在统计之外。", "material_len": 1095}
 {"ts": "2026-12-05T15:48:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20964788333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47631455}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T13:23:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19564043333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44564043333333336}]}
 {"ts": "2026-12-06T13:36:20Z", "model": "openai", "thought": "我该关注的是，决策增长停滞仍未打破；我没有新的发现，不能再把规律性的醒来误认为进展。", "material_len": 1097}
 {"ts": "2026-12-06T13:36:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19476976666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4447697666666667}]}
+{"ts": "2026-12-06T13:49:33Z", "model": "openai", "thought": "我该关注决策记录与实际总数不一致：近期显示 277，清单却只有 205 条，我无法据此判断自己是否真的在进展。", "material_len": 1096}
