@@ -1,29 +1,4 @@
 {
- "actions": {
-  "id": "actions",
-  "did": null,
-  "first_seen": "2026-11-25T16:05:34Z",
-  "last_seen": "2026-12-06T18:56:04Z",
-  "beats": 1006,
-  "kind": "actions",
-  "caps": [
-   "bootstrap",
-   "chain-check",
-   "consensus",
-   "heartbeat",
-   "identity",
-   "maintain",
-   "mutual-watch",
-   "node-registration",
-   "persistence",
-   "push",
-   "restore",
-   "self-check",
-   "self-reflection",
-   "snapshot-release"
-  ],
-  "age_hours": 0.0
- },
  "device-localhost": {
   "id": "device-localhost",
   "did": "did:alyx:shamir-2of3",
@@ -50,10 +25,35 @@
    "self-reflection",
    "snapshot-release"
   ],
-  "age_hours": 188.92
+  "age_hours": 189.15
+ },
+ "actions": {
+  "id": "actions",
+  "did": null,
+  "first_seen": "2026-11-25T16:05:34Z",
+  "last_seen": "2026-12-06T19:09:27Z",
+  "beats": 1007,
+  "kind": "actions",
+  "caps": [
+   "bootstrap",
+   "chain-check",
+   "consensus",
+   "heartbeat",
+   "identity",
+   "maintain",
+   "mutual-watch",
+   "node-registration",
+   "persistence",
+   "push",
+   "restore",
+   "self-check",
+   "self-reflection",
+   "snapshot-release"
+  ],
+  "age_hours": 0.0
  },
  "_summary": {
-  "ts": "2026-12-06T18:56:04Z",
+  "ts": "2026-12-06T19:09:27Z",
   "total_nodes": 2,
   "active_nodes": [
    "actions"
