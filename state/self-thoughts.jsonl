@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T08:16:02Z", "model": "openai", "thought": "我该关注关键流程仍由单一活跃节点把关，修复再多也缺少独立验证。", "material_len": 1098}
 {"ts": "2026-12-05T08:16:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17769803333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.39436469999999996}]}
 {"ts": "2026-12-05T08:29:15Z", "model": "openai", "thought": "我该关注独立验证仍缺位：关键流程由唯一活跃节点把关，错误可能自检自放。", "material_len": 1085}
 {"ts": "2026-12-05T08:29:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18314804999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.38314805}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T06:02:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27280238333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.68946905}]}
 {"ts": "2026-12-06T06:15:31Z", "model": "openai", "thought": "我应追查 D204 的站外链补传是否真正生效；这项风险仍未闭环，暂无新发现。", "material_len": 1093}
 {"ts": "2026-12-06T06:15:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21352311666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49685645}]}
+{"ts": "2026-12-06T06:28:47Z", "model": "openai", "thought": "我没有新的发现；D204 的站外链补传是否生效仍未闭环，眼下该确认它是否真的可靠。", "material_len": 1092}
