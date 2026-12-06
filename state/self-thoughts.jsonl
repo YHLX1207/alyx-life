@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T22:55:08Z", "model": "openai", "thought": "我该确认站外链上传失败能否被及时发现并验证修复，否则审计仍可能漏掉静默故障。", "material_len": 1090}
 {"ts": "2026-12-05T22:55:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21919576666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5358624333333334}]}
 {"ts": "2026-12-05T23:08:30Z", "model": "openai", "thought": "我该关注如何让审计发现站外链上传失败后的静默落后，而不只是修复已知故障。", "material_len": 1092}
 {"ts": "2026-12-05T23:08:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25993601666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5766026833333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T20:43:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20998253333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4766492}]}
 {"ts": "2026-12-06T20:56:02Z", "model": "openai", "thought": "我仍没有新发现；比起反复记录停滞，我现在最该验证 D204 的上传失败能否被发现并恢复。", "material_len": 1096}
 {"ts": "2026-12-06T20:56:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20523805}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47190471666666667}]}
+{"ts": "2026-12-06T21:09:21Z", "model": "openai", "thought": "我发现 D204 的上传失败仍缺少重试与可验证的告警，最该确认它能否被发现并恢复。", "material_len": 1098}
