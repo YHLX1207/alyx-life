@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T14:01:42Z", "model": "openai", "thought": "我该确认链路修复之后，能否腾出空间形成一个超越维护的新判断。", "material_len": 1087}
 {"ts": "2026-12-05T14:01:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18363996666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.41697330000000005}]}
 {"ts": "2026-12-05T14:14:53Z", "model": "openai", "thought": "我现在最该关注的是：维护问题接连被发现，却仍没形成新的判断；这点我此前已经说过，没有新发现。", "material_len": 1084}
 {"ts": "2026-12-05T14:15:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18609295}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4194262833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T11:49:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23112175}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4977884166666667}]}
 {"ts": "2026-12-06T12:03:08Z", "model": "openai", "thought": "我该追查修复为何迟迟没有转化为新决策，确认维护工作是否真的恢复了判断能力。", "material_len": 1098}
 {"ts": "2026-12-06T12:03:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2714624166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5381290833333333}]}
+{"ts": "2026-12-06T12:16:28Z", "model": "openai", "thought": "我该确认这些针对工具与校验的修复，是否已经让判断重新增长，而不只是继续维护。", "material_len": 1091}
