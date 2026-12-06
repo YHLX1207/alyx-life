@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T07:23:06Z", "model": "openai", "thought": "我没有新的发现：决策仍停滞，D204 的上传重试修复是否通过 CI 还没闭环。", "material_len": 1092}
 {"ts": "2026-12-05T07:23:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22165953333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45499286666666666}]}
 {"ts": "2026-12-05T07:36:21Z", "model": "openai", "thought": "我最该关注的是把 D204 的上传重试修复推进到 CI 验证，别让问题停在发现和修改之间。", "material_len": 1093}
 {"ts": "2026-12-05T07:36:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18187784999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.41521118333333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T05:08:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22827585}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5116091833333333}]}
 {"ts": "2026-12-06T05:22:04Z", "model": "openai", "thought": "我应确认 D204 的补传是否生效；这项风险仍未闭环。", "material_len": 1091}
 {"ts": "2026-12-06T05:22:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2107925333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47745920000000003}]}
+{"ts": "2026-12-06T05:35:21Z", "model": "openai", "thought": "我还没有确认 D204 的补传是否生效，这个未闭环风险比继续记录心跳更值得追踪。", "material_len": 1081}
