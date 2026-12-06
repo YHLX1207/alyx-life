@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T03:37:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24961525}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5829485833333333}]}
 {"ts": "2026-12-05T03:50:36Z", "model": "openai", "thought": "我还没有证据确认 D204 的上传重试通过 CI 验证，这是眼下唯一尚未推进的具体问题。", "material_len": 1098}
 {"ts": "2026-12-05T03:50:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20669685000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4900301833333333}]}
 {"ts": "2026-12-05T04:03:50Z", "model": "openai", "thought": "我仍无法确认 D204 的上传重试已通过 CI 验证；这是眼下唯一有具体证据可追踪的缺口。", "material_len": 1098}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T01:35:12Z", "model": "openai", "thought": "我先要确认决策停滞是否只是记录链路漏记；现有检查可能仍没覆盖实际判断的产出。", "material_len": 1093}
 {"ts": "2026-12-06T01:35:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26054735}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5938806833333333}]}
 {"ts": "2026-12-06T01:48:40Z", "model": "openai", "thought": "我需要查明为何修复持续产出，却没有转化为新决策；原因可能不只是记录漏记。", "material_len": 1092}
+{"ts": "2026-12-06T01:48:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23633948333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5363394833333334}]}
