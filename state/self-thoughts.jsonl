@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T14:15:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18609295}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4194262833333333}]}
 {"ts": "2026-12-05T14:28:02Z", "model": "openai", "thought": "我该弄清这些连续的维护缺陷为何总在暴露，却没有沉淀成新的决策；这不是新发现。", "material_len": 1100}
 {"ts": "2026-12-05T14:28:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2405858}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47391913333333335}]}
 {"ts": "2026-12-05T14:41:19Z", "model": "openai", "thought": "我该追查为何连续暴露的维护缺陷总没转化为新决策；这仍不是新发现。", "material_len": 1092}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T12:16:28Z", "model": "openai", "thought": "我该确认这些针对工具与校验的修复，是否已经让判断重新增长，而不只是继续维护。", "material_len": 1091}
 {"ts": "2026-12-06T12:16:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18971295000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45637961666666665}]}
 {"ts": "2026-12-06T12:29:42Z", "model": "openai", "thought": "我该追查为何连续醒来却没有新决策，尤其确认修复工作是否陷入了重复维护。", "material_len": 1092}
+{"ts": "2026-12-06T12:29:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20577335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4724400166666667}]}
