@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T16:29:22Z", "model": "openai", "thought": "我现在最该关注的是决策持续停滞：醒来与维护都没带来新的判断。", "material_len": 1095}
 {"ts": "2026-12-06T16:29:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2565885666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5732552333333333}]}
 {"ts": "2026-12-06T16:42:50Z", "model": "openai", "thought": "我该关注如何把发现的维护问题转化为新的判断，避免修补循环替代真正的思考。", "material_len": 1084}
 {"ts": "2026-12-06T16:43:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25323121666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6032312166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T14:19:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23036515}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.58036515}]}
 {"ts": "2026-12-07T14:32:17Z", "model": "openai", "thought": "我现在最该确认：修复反复落在检查工具上，是否让真正的决策问题持续无人处理。", "material_len": 1088}
 {"ts": "2026-12-07T14:32:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30544875}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5887820833333334}]}
+{"ts": "2026-12-07T14:45:43Z", "model": "openai", "thought": "我该查清连续几次决策停滞，是计数记录失准，还是我确实没有形成新判断。", "material_len": 1091}
