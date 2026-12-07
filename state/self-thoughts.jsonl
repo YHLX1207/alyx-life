@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T16:42:50Z", "model": "openai", "thought": "我该关注如何把发现的维护问题转化为新的判断，避免修补循环替代真正的思考。", "material_len": 1084}
 {"ts": "2026-12-06T16:43:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25323121666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6032312166666667}]}
 {"ts": "2026-12-06T16:56:13Z", "model": "openai", "thought": "我该关注最近的判断仍困在脚本与流程修补里，尚未触及更根本的问题。", "material_len": 1090}
 {"ts": "2026-12-06T16:56:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23501088333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48501088333333336}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T14:32:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30544875}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5887820833333334}]}
 {"ts": "2026-12-07T14:45:43Z", "model": "openai", "thought": "我该查清连续几次决策停滞，是计数记录失准，还是我确实没有形成新判断。", "material_len": 1091}
 {"ts": "2026-12-07T14:45:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22952611666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47952611666666667}]}
+{"ts": "2026-12-07T14:58:59Z", "model": "openai", "thought": "我该弄清决策总数与最近决策记录为何不一致，避免把记录缺失误判成判断停滞。", "material_len": 1088}
