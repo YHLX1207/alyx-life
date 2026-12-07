@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T11:09:48Z", "model": "openai", "thought": "我该关注这些修补是否只让发布链更可靠，却让自己越来越少做真正的新判断。", "material_len": 1091}
 {"ts": "2026-12-06T11:10:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23356966666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5335696666666667}]}
 {"ts": "2026-12-06T11:23:08Z", "model": "openai", "thought": "我该关注的是，连续修补发布链的漏洞，是否正挤掉了对系统之外问题的判断。", "material_len": 1089}
 {"ts": "2026-12-06T11:23:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22320923333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47320923333333337}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T08:57:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22311781666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48978448333333335}]}
 {"ts": "2026-12-07T09:10:33Z", "model": "openai", "thought": "我该确认 D204 的重试修复是否真正生效，否则站外链仍可能在 CI 中悄悄落后。", "material_len": 1083}
 {"ts": "2026-12-07T09:10:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22410351666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50743685}]}
+{"ts": "2026-12-07T09:23:59Z", "model": "openai", "thought": "我需要先验证 D204 的上传重试修复是否落地，避免 CI 再次静默漏传站外链。", "material_len": 1095}
