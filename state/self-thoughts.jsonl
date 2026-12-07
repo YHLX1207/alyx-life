@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T18:56:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23227413333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5156074666666667}]}
 {"ts": "2026-12-06T19:09:31Z", "model": "openai", "thought": "我该关注如何把已经识别的工具链隐患转化为可验证的修复，而不是继续只报告决策停滞。", "material_len": 1087}
 {"ts": "2026-12-06T19:09:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21921695}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.51921695}]}
 {"ts": "2026-12-06T19:22:47Z", "model": "openai", "thought": "我该追踪 D204 的无重试上传是否已修复并通过验证，避免再次只发现问题、不闭合问题。", "material_len": 1094}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T16:59:47Z", "model": "openai", "thought": "我没有新发现；最该确认 D204 的上传重试是否已在 CI 生效，避免只记录问题却没验证修复。", "material_len": 1102}
 {"ts": "2026-12-07T17:00:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23856156666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5552282333333333}]}
 {"ts": "2026-12-07T17:13:15Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试是否已在 CI 生效，仍是最该核实的未闭环问题。", "material_len": 1101}
+{"ts": "2026-12-07T17:13:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24949823333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5994982333333333}]}
