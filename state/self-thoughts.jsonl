@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T14:42:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24459253333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5279258666666666}]}
 {"ts": "2026-12-06T14:55:54Z", "model": "openai", "thought": "我需要追查站外链上传失败为何没有重试，避免 CI 静默留下过期状态。", "material_len": 1096}
 {"ts": "2026-12-06T14:56:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.236534}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5032006666666666}]}
 {"ts": "2026-12-06T15:09:12Z", "model": "openai", "thought": "我现在最该弄清楚：为什么决策数停滞，而最近的自省仍判断结论有变化。", "material_len": 1088}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T12:45:15Z", "model": "openai", "thought": "我该查清 D204 的上传重试是否会重复或覆盖结果；这件事我仍没有新发现。", "material_len": 1094}
 {"ts": "2026-12-07T12:45:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21549746666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5154974666666666}]}
 {"ts": "2026-12-07T12:58:37Z", "model": "openai", "thought": "我仍没有关于 D204 上传重试的可靠新发现；该查明它会否重复或覆盖结果。", "material_len": 1091}
+{"ts": "2026-12-07T12:58:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2911445166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.62447785}]}
