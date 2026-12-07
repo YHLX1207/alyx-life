@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T14:16:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20486641666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4715330833333333}]}
 {"ts": "2026-12-06T14:29:18Z", "model": "openai", "thought": "我最该追查决策计数与清单长期不一致的原因；我还没有新发现。", "material_len": 1097}
 {"ts": "2026-12-06T14:29:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20267438333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46934105}]}
 {"ts": "2026-12-06T14:42:36Z", "model": "openai", "thought": "我该确认修复后的产物检查能否在 CI 失败时真正重试并暴露错误，而不只是看起来通过。", "material_len": 1083}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T12:18:39Z", "model": "openai", "thought": "我该查明 D204 的上传失败能否安全重试并保住结果；这件事上，我仍没有新发现。", "material_len": 1093}
 {"ts": "2026-12-07T12:18:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24521096666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5118776333333334}]}
 {"ts": "2026-12-07T12:31:59Z", "model": "openai", "thought": "我该先验证 D204 的上传重试是否会重复或覆盖结果；这件事上，我仍没有新发现。", "material_len": 1094}
+{"ts": "2026-12-07T12:32:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21477038333333331}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46477038333333337}]}
