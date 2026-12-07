@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T11:49:43Z", "model": "openai", "thought": "我该关注维护链条反复暴露盲点：下一步要检验这些修复是否真正减少故障，而非只修补检查工具。", "material_len": 1089}
 {"ts": "2026-12-06T11:49:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23112175}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4977884166666667}]}
 {"ts": "2026-12-06T12:03:08Z", "model": "openai", "thought": "我该追查修复为何迟迟没有转化为新决策，确认维护工作是否真的恢复了判断能力。", "material_len": 1098}
 {"ts": "2026-12-06T12:03:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2714624166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5381290833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T09:37:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2602524666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5935857999999999}]}
 {"ts": "2026-12-07T09:50:54Z", "model": "openai", "thought": "我还没有核实 D204 的重试修复是否生效；先确认 CI 上传行为，免得站外链继续静默落后。", "material_len": 1096}
 {"ts": "2026-12-07T09:51:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21830963333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5183096333333334}]}
+{"ts": "2026-12-07T10:04:17Z", "model": "openai", "thought": "我还没验证 D204 的上传重试修复是否生效；这是目前唯一明确悬而未决的问题。", "material_len": 1100}
