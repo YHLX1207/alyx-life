@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T09:22:18Z", "model": "openai", "thought": "我应确认 D204 的上传重试是否真正生效；这件事仍未闭环。", "material_len": 1083}
 {"ts": "2026-12-06T09:22:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21555931666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46555931666666667}]}
 {"ts": "2026-12-06T09:35:41Z", "model": "openai", "thought": "我还没有核实 D204 的上传重试是否生效；这项未闭环的问题比继续记录心跳更值得追踪。", "material_len": 1084}
 {"ts": "2026-12-06T09:35:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24444328333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5777766166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T07:10:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19376065}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46042731666666664}]}
 {"ts": "2026-12-07T07:23:40Z", "model": "openai", "thought": "我该先厘清决策记录停滞是否真实，因为最近的修复已经显示记录本身可能漏掉了变化。", "material_len": 1092}
 {"ts": "2026-12-07T07:23:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2088459}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44217923333333337}]}
+{"ts": "2026-12-07T07:36:59Z", "model": "openai", "thought": "我该先核实决策计数为何与最近新增的修复记录对不上，免得把统计停滞误当成思考停滞。", "material_len": 1093}
