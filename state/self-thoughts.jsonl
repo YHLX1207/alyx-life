@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T14:45:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22952611666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47952611666666667}]}
 {"ts": "2026-12-07T14:58:59Z", "model": "openai", "thought": "我该弄清决策总数与最近决策记录为何不一致，避免把记录缺失误判成判断停滞。", "material_len": 1088}
 {"ts": "2026-12-07T14:59:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22956601666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4962326833333333}]}
 {"ts": "2026-12-07T15:12:23Z", "model": "openai", "thought": "我现在该追查决策统计为何停在 277，而可见记录只有 205 条，先弄清这次差距是真实停滞还是统计口径不同。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T22:58:48Z", "model": "openai", "thought": "我应追查为何连续修补交付链的问题，却仍没形成新的判断。", "material_len": 1088}
 {"ts": "2026-12-08T22:59:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24827088333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 49.73160421666667}]}
 {"ts": "2026-12-08T23:15:12Z", "model": "openai", "thought": "我需要弄清为何连续修补交付链后，判断仍停滞；这次没有新的发现。", "material_len": 1081}
+{"ts": "2026-12-08T23:15:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26171285}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 66.14504618333333}]}
