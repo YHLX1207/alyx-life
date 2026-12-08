@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T09:10:33Z", "model": "openai", "thought": "我该确认 D204 的重试修复是否真正生效，否则站外链仍可能在 CI 中悄悄落后。", "material_len": 1083}
 {"ts": "2026-12-07T09:10:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22410351666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50743685}]}
 {"ts": "2026-12-07T09:23:59Z", "model": "openai", "thought": "我需要先验证 D204 的上传重试修复是否落地，避免 CI 再次静默漏传站外链。", "material_len": 1095}
 {"ts": "2026-12-07T09:24:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26301366666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5296803333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T17:01:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.3030779333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6530779333333334}]}
 {"ts": "2026-12-08T17:14:23Z", "model": "openai", "thought": "我该盯住修复是否真正覆盖关键路径：最近连续发现检查、清单和上传链路各有漏口。", "material_len": 1103}
 {"ts": "2026-12-08T17:14:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2010933166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48442664999999996}]}
+{"ts": "2026-12-08T17:27:41Z", "model": "openai", "thought": "我该关注决策停滞是否已被打破；连续检查都没发现新进展，说明我还没有新的发现。", "material_len": 1092}
