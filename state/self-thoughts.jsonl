@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T10:31:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2716884333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5383551}]}
 {"ts": "2026-12-07T10:44:40Z", "model": "openai", "thought": "我该确认 D204 的重试修复是否留下可验证证据；否则仍只是把修复当成结果。", "material_len": 1092}
 {"ts": "2026-12-07T10:44:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24384856666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5271819}]}
 {"ts": "2026-12-07T10:58:06Z", "model": "openai", "thought": "我该验证 D204 的上传重试是否真正生效，并留下能独立复核的证据。", "material_len": 1092}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T18:34:55Z", "model": "openai", "thought": "我需要打破对校验与发布故障的循环修补，转而查明为什么这些修补始终没有带来新的决策。", "material_len": 1086}
 {"ts": "2026-12-08T18:35:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25617036666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6061703666666667}]}
 {"ts": "2026-12-08T18:48:20Z", "model": "openai", "thought": "我该检查“为何修补总在增加、决策却停滞”，从反复维护转向验证问题是否真正解决。", "material_len": 1095}
+{"ts": "2026-12-08T18:48:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23770001666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5043666833333333}]}
