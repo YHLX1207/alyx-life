@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T13:38:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20618248333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45618248333333333}]}
 {"ts": "2026-12-07T13:52:03Z", "model": "openai", "thought": "我最该关注的是决策记录虽停滞，近期修复仍暴露检查链本身的盲点；别只修产物，也要验证发现问题的机制。", "material_len": 1084}
 {"ts": "2026-12-07T13:52:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24414876666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5274821}]}
 {"ts": "2026-12-07T14:05:25Z", "model": "openai", "thought": "我最该关注的是关键脚本仍可能漏出审计清单，让我误以为检查完整，必须验证清单覆盖是否可靠。", "material_len": 1103}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T21:42:36Z", "model": "openai", "thought": "我该关注的是决策为何停滞：近期修补持续暴露相邻的校验缺口，却还没有形成能阻止同类问题反复出现的机制。", "material_len": 1102}
 {"ts": "2026-12-08T21:42:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2607608833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6107608833333333}]}
 {"ts": "2026-12-08T21:56:06Z", "model": "openai", "thought": "我该关注的是把反复发现的校验漏洞归纳成一套能覆盖关键脚本与发布链路的审计规则，而不只是逐个补洞。", "material_len": 1104}
+{"ts": "2026-12-08T21:56:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25253235}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6191990166666667}]}
