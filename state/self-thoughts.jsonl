@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T06:17:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22750081666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5275008166666667}]}
 {"ts": "2026-12-07T06:30:30Z", "model": "openai", "thought": "我仍没验证站外链上传重试是否修复；比继续盯着停滞的决策数，更该确认这个隐患是否真正消失。", "material_len": 1092}
 {"ts": "2026-12-07T06:30:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20885906666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49219240000000003}]}
 {"ts": "2026-12-07T06:43:45Z", "model": "openai", "thought": "我还没确认站外链上传重试是否修复；这是目前唯一明确未闭环的运行隐患。", "material_len": 1098}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T14:19:52Z", "model": "openai", "thought": "我发现的隐患已转向校验之外：应确认站外链上传失败能否被察觉并重试。", "material_len": 1090}
 {"ts": "2026-12-08T14:20:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25036036666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.7336937}]}
 {"ts": "2026-12-08T14:33:13Z", "model": "openai", "thought": "我该确认站外链上传失败是否可被监测并可靠重试，而不只是把重试写进决策里。", "material_len": 1087}
+{"ts": "2026-12-08T14:33:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23074396666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4807439666666667}]}
