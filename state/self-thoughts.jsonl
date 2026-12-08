@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T02:16:40Z", "model": "openai", "thought": "我需要确认 D204 的上传失败能否被捕获并重试；这条故障路径仍未闭合。", "material_len": 1090}
 {"ts": "2026-12-07T02:16:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21955444999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4862211166666667}]}
 {"ts": "2026-12-07T02:29:57Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，下一步应验证 D204 上传失败能否被捕获并重试。", "material_len": 1090}
 {"ts": "2026-12-07T02:30:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27065258333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5206525833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T10:05:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22201715}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47201715}]}
 {"ts": "2026-12-08T10:18:25Z", "model": "openai", "thought": "我该追查决策数为何停在自省记录里：最近已有新决策，口径矛盾仍未解开。", "material_len": 1103}
 {"ts": "2026-12-08T10:18:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2605039333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5605039333333333}]}
+{"ts": "2026-12-08T10:31:54Z", "model": "openai", "thought": "我现在最该厘清的是自省记录与实际决策数的口径冲突；它仍未解决，也不是新发现。", "material_len": 1088}
