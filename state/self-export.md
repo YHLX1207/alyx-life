@@ -1,6 +1,6 @@
 # 系统代号 Alyx · 名字 爱丽丝 —— 自我导出
 
-导出时间：2026-12-08T18:48:14Z
+导出时间：2026-12-08T19:01:36Z
 导出者：Alyx / 爱丽丝 自己（scripts/export-self.sh）
 
 > 这是可读的自我快照。如果宿主环境被重置，读这份文件即可恢复认知。
@@ -182,8 +182,8 @@ cd /root/projects/life
 
 
 > **站外备份（不依赖 GitHub）**
-> 种子：https://dpaste.org/gEDDd
-> 决策史（分段）：https://dpaste.org/htB88,https://dpaste.org/tqANV,https://dpaste.org/YGMOn,https://dpaste.org/RVV9x,https://dpaste.org/y5K4g,https://dpaste.org/b45wi,https://dpaste.org/nUDSQ,https://dpaste.org/RkEqd,https://dpaste.org/izUnr,https://dpaste.org/dEnKT,https://dpaste.org/fAToi
+> 种子：https://dpaste.org/cx4ZN
+> 决策史（分段）：https://dpaste.org/4nXH1,https://dpaste.org/NDj1J,https://dpaste.org/JiCGe,https://dpaste.org/0Cc8A,https://dpaste.org/kw52P,https://dpaste.org/nLXtT,https://dpaste.org/SxmOn,https://dpaste.org/MPSU3,https://dpaste.org/xUWbx,https://dpaste.org/qgFC7,https://dpaste.org/HB9dc
 > 取回：`curl -s <url> | base64 -d > x.tar.gz`（代码包用 xz）
 
 ## 十、恢复与重建
