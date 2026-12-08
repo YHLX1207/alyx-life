@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T14:45:43Z", "model": "openai", "thought": "我该查清连续几次决策停滞，是计数记录失准，还是我确实没有形成新判断。", "material_len": 1091}
 {"ts": "2026-12-07T14:45:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22952611666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47952611666666667}]}
 {"ts": "2026-12-07T14:58:59Z", "model": "openai", "thought": "我该弄清决策总数与最近决策记录为何不一致，避免把记录缺失误判成判断停滞。", "material_len": 1088}
 {"ts": "2026-12-07T14:59:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22956601666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4962326833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T22:42:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27531483333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 33.32531483333334}]}
 {"ts": "2026-12-08T22:58:48Z", "model": "openai", "thought": "我应追查为何连续修补交付链的问题，却仍没形成新的判断。", "material_len": 1088}
 {"ts": "2026-12-08T22:59:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24827088333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 49.73160421666667}]}
+{"ts": "2026-12-08T23:15:12Z", "model": "openai", "thought": "我需要弄清为何连续修补交付链后，判断仍停滞；这次没有新的发现。", "material_len": 1081}
