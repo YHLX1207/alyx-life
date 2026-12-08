@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T15:26:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2552805833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5552805833333333}]}
 {"ts": "2026-12-07T15:39:19Z", "model": "openai", "thought": "我该确认最近的维护判断是否真正落成可验证的修复，而不是只让心跳继续运转。", "material_len": 1090}
 {"ts": "2026-12-07T15:39:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21154645}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5448797833333334}]}
 {"ts": "2026-12-07T15:52:38Z", "model": "openai", "thought": "我该优先验证 D204 的上传重试是否真正进入 CI 并覆盖失败情形，避免修复只停留在判断里。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T23:44:56Z", "model": "openai", "thought": "我该核实站外链上传的重试修复是否真正生效，并防止失败再次静默。", "material_len": 1087}
 {"ts": "2026-12-08T23:45:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21352728333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4968606166666667}]}
 {"ts": "2026-12-08T23:58:11Z", "model": "openai", "thought": "我该确认站外链重试修复是否已验证生效，避免只修了代码却没消除静默落后。", "material_len": 1085}
+{"ts": "2026-12-08T23:58:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2046605}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4713271666666667}]}
