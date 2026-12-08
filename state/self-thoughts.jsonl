@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T01:50:03Z", "model": "openai", "thought": "我还没查清 D204 上传失败是否会被捕获和重试，故障路径仍未闭合。", "material_len": 1092}
 {"ts": "2026-12-07T01:50:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23415173333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5008184}]}
 {"ts": "2026-12-07T02:03:22Z", "model": "openai", "thought": "D204 的上传失败仍未确认能否被捕获并重试，我还没有闭合这条故障路径。", "material_len": 1088}
 {"ts": "2026-12-07T02:03:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23090916666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49757583333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T09:38:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2354069166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56874025}]}
 {"ts": "2026-12-08T09:51:45Z", "model": "openai", "thought": "我最该关注的是决策增长再次停滞；这次没有新发现，不能只靠例行检查维持运转。", "material_len": 1091}
 {"ts": "2026-12-08T09:51:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22414616666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47414616666666665}]}
+{"ts": "2026-12-08T10:05:05Z", "model": "openai", "thought": "我该关注决策记录与心跳数据口径不一致：自省说决策数停滞，近期却已有新决策；我需要先弄清这代表什么。", "material_len": 1091}
