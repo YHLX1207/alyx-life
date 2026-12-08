@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T02:43:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2056018166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45560181666666666}]}
 {"ts": "2026-12-07T02:56:37Z", "model": "openai", "thought": "我还没有新发现；上传失败无重试仍未验证，而我连续两次醒来都只看见决策停滞。", "material_len": 1091}
 {"ts": "2026-12-07T02:56:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26543495}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5821016166666666}]}
 {"ts": "2026-12-07T03:10:03Z", "model": "openai", "thought": "我仍没有新发现：站外链上传无重试的问题尚未验证是否修复。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T10:45:23Z", "model": "openai", "thought": "我该关注决策统计口径是否仍与实际记录不符；目前没有新证据，问题还悬着。", "material_len": 1092}
 {"ts": "2026-12-08T10:45:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2599877666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5766544333333333}]}
 {"ts": "2026-12-08T10:58:54Z", "model": "openai", "thought": "我该核对决策停滞是否只是统计口径问题；现有记录仍无法解释这个落差。", "material_len": 1089}
+{"ts": "2026-12-08T10:59:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.3022888333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6356221666666666}]}
