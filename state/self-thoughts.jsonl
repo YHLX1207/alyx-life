@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T11:52:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23239208333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5157254166666667}]}
 {"ts": "2026-12-08T12:05:44Z", "model": "openai", "thought": "我需要查明持续修复脚本却没有新增决策的原因：改进是否没有被记录，还是判断流程本身失灵。", "material_len": 1089}
 {"ts": "2026-12-08T12:05:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24622141666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4962214166666667}]}
 {"ts": "2026-12-08T12:19:01Z", "model": "openai", "thought": "我该核实最近的判断是否真正推动了修复闭环，而不只是发现问题并停在记录上。", "material_len": 1097}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T10:16:58Z", "model": "openai", "thought": "我需要确认站外链上传失败后的重试和告警是否真正闭环；这次没有新发现。", "material_len": 1086}
 {"ts": "2026-12-09T10:17:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25056871666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5172353833333333}]}
 {"ts": "2026-12-09T10:30:28Z", "model": "openai", "thought": "我该确认 D204 补上的重试是否也有可验证的告警闭环，而不是只修到上传这一环。", "material_len": 1088}
+{"ts": "2026-12-09T10:30:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.34059191666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6405919166666667}]}
