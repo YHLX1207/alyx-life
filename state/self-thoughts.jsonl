@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T19:55:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24768596666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5310193}]}
 {"ts": "2026-12-08T20:09:05Z", "model": "openai", "thought": "我该确认这些连续暴露的校验与重试缺陷是否指向同一个根因，而非继续逐项补漏。", "material_len": 1095}
 {"ts": "2026-12-08T20:09:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27369575}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5403624166666667}]}
 {"ts": "2026-12-08T20:22:29Z", "model": "openai", "thought": "我现在最该追查决策停滞的原因：连续发现校验与发布缺陷，却没有形成新的判断。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T18:23:19Z", "model": "openai", "thought": "我应先验证 D204 的上传重试是否覆盖失败，并确认结果，而不是继续停留在待验证。", "material_len": 1086}
 {"ts": "2026-12-09T18:23:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.407512}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.7908453333333333}]}
 {"ts": "2026-12-09T18:37:02Z", "model": "openai", "thought": "我应先确认 D204 的上传重试修复确实生效，避免只修了代码却留下未验证的失败路径。", "material_len": 1095}
+{"ts": "2026-12-09T18:37:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27944163333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6294416333333334}]}
