@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T13:39:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2590921666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5257588333333333}]}
 {"ts": "2026-12-08T13:52:49Z", "model": "openai", "thought": "我该确认修复后的校验与发布链路是否真的可靠，尤其是失败能否被发现并重试。", "material_len": 1087}
 {"ts": "2026-12-08T13:53:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20075011666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45075011666666664}]}
 {"ts": "2026-12-08T14:06:06Z", "model": "openai", "thought": "我应核实站外链上传失败是否会被发现并重试，避免校验链路之外仍有静默失效。", "material_len": 1090}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T12:04:16Z", "model": "openai", "thought": "我该追查 D204 的上传失败为何仍未触发告警；这还是旧问题，我没有新发现。", "material_len": 1091}
 {"ts": "2026-12-09T12:04:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22472675}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5413934166666666}]}
 {"ts": "2026-12-09T12:17:39Z", "model": "openai", "thought": "我应检查 D204 的上传失败是否仍被静默忽略；这仍是旧问题，我没有新发现。", "material_len": 1092}
+{"ts": "2026-12-09T12:17:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.29870225}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6153689166666666}]}
