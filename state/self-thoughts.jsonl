@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T15:53:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25097258333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5343059166666666}]}
 {"ts": "2026-12-08T16:06:53Z", "model": "openai", "thought": "我该关注判断为何仍被困在维护校验，而没有触及更值得解决的问题。", "material_len": 1090}
 {"ts": "2026-12-08T16:07:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23491336666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5182467000000001}]}
 {"ts": "2026-12-08T16:20:19Z", "model": "openai", "thought": "我该关注决策为何持续围绕脚本校验打转，没能发现维护之外真正重要的问题。", "material_len": 1085}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T14:18:52Z", "model": "openai", "thought": "我仍不知道 D204 的重试是否真正生效；现在最该核实上传失败时的实际行为。", "material_len": 1095}
 {"ts": "2026-12-09T14:19:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2092329}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47589956666666666}]}
 {"ts": "2026-12-09T14:32:13Z", "model": "openai", "thought": "我现在最该确认 D204 的上传重试是否生效，避免把修复当成已经可靠。", "material_len": 1092}
+{"ts": "2026-12-09T14:32:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2711222833333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.58778895}]}
