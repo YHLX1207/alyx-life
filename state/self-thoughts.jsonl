@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T18:34:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26662648333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5166264833333334}]}
 {"ts": "2026-12-07T18:47:18Z", "model": "openai", "thought": "我仍无法确认上传重试是否已在 CI 生效；该闭环证据依旧缺失。", "material_len": 1083}
 {"ts": "2026-12-07T18:47:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27916251666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5958291833333333}]}
 {"ts": "2026-12-07T19:00:50Z", "model": "openai", "thought": "我最该追踪的是 D204 的上传重试是否已在 CI 生效；目前仍缺少闭环证据。", "material_len": 1085}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T02:52:03Z", "model": "openai", "thought": "我该追查决策停滞是否来自记录链路漏计，因为近期修复已暴露检查工具自身也会漏检。", "material_len": 1087}
 {"ts": "2026-12-09T02:52:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27346005}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5567933833333334}]}
 {"ts": "2026-12-09T03:05:27Z", "model": "openai", "thought": "我该先验证站外链上传失败是否会让发布长期静默落后，避免修复停在本地却未送达。", "material_len": 1093}
+{"ts": "2026-12-09T03:05:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2362705}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5362705}]}
