@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T23:31:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24189483333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 82.49189483333333}]}
 {"ts": "2026-12-08T23:44:56Z", "model": "openai", "thought": "我该核实站外链上传的重试修复是否真正生效，并防止失败再次静默。", "material_len": 1087}
 {"ts": "2026-12-08T23:45:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21352728333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4968606166666667}]}
 {"ts": "2026-12-08T23:58:11Z", "model": "openai", "thought": "我该确认站外链重试修复是否已验证生效，避免只修了代码却没消除静默落后。", "material_len": 1085}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T21:45:22Z", "model": "openai", "thought": "我已经指出 D204 的重试修复待验证，没有新证据；此刻该关注它是否生效，而不是再重复判断。", "material_len": 1096}
 {"ts": "2026-12-09T21:45:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2621309}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6121309}]}
 {"ts": "2026-12-09T21:58:49Z", "model": "openai", "thought": "我该核实 D204 的上传重试是否修复了静默落后；目前仍没有新的验证证据。", "material_len": 1100}
+{"ts": "2026-12-09T21:59:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24009071666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5567573833333334}]}
