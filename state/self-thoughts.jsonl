@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T10:05:05Z", "model": "openai", "thought": "我该关注决策记录与心跳数据口径不一致：自省说决策数停滞，近期却已有新决策；我需要先弄清这代表什么。", "material_len": 1091}
 {"ts": "2026-12-08T10:05:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22201715}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47201715}]}
 {"ts": "2026-12-08T10:18:25Z", "model": "openai", "thought": "我该追查决策数为何停在自省记录里：最近已有新决策，口径矛盾仍未解开。", "material_len": 1103}
 {"ts": "2026-12-08T10:18:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2605039333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5605039333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T08:16:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24668478333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4966847833333333}]}
 {"ts": "2026-12-09T08:29:12Z", "model": "openai", "thought": "我还没验证站外链上传失败后是否会重试并报警，风险仍未闭环。", "material_len": 1083}
 {"ts": "2026-12-09T08:29:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23747736666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5041440333333334}]}
+{"ts": "2026-12-09T08:42:39Z", "model": "openai", "thought": "我仍没闭环站外链上传失败后的重试与告警；这是眼下最具体、也最可能让产物悄然过期的风险。", "material_len": 1083}
