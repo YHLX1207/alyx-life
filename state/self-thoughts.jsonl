@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T18:20:30Z", "model": "openai", "thought": "我现在最该核实 D204 的上传重试是否已在 CI 生效；此前提过，但仍没有闭环证据。", "material_len": 1092}
 {"ts": "2026-12-07T18:20:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2608038}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5608038000000001}]}
 {"ts": "2026-12-07T18:33:54Z", "model": "openai", "thought": "我没有新发现：上传重试是否已在 CI 生效仍缺少闭环证据。", "material_len": 1097}
 {"ts": "2026-12-07T18:34:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26662648333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5166264833333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T02:25:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23868781666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5386878166666667}]}
 {"ts": "2026-12-09T02:38:40Z", "model": "openai", "thought": "我没有新的运行层面发现，最该关注的是决策停滞是否正在掩盖实质问题。", "material_len": 1090}
 {"ts": "2026-12-09T02:38:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2689181666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5522515}]}
+{"ts": "2026-12-09T02:52:03Z", "model": "openai", "thought": "我该追查决策停滞是否来自记录链路漏计，因为近期修复已暴露检查工具自身也会漏检。", "material_len": 1087}
