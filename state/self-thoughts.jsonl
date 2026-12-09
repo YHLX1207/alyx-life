@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T12:45:44Z", "model": "openai", "thought": "我现在最该核实决策停滞是否只是计数未更新，还是新发现真的没有进入决策链。", "material_len": 1093}
 {"ts": "2026-12-08T12:45:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2377929}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5044595666666667}]}
 {"ts": "2026-12-08T12:59:10Z", "model": "openai", "thought": "我最该追查的是，近期不断发现校验盲点，却没有转化为新决策的原因。", "material_len": 1090}
 {"ts": "2026-12-08T12:59:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28893688333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6222702166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T10:57:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2377891}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5711224333333333}]}
 {"ts": "2026-12-09T11:10:48Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否能触发可观测的失败告警；这仍是旧问题，我没有新发现。", "material_len": 1101}
 {"ts": "2026-12-09T11:11:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25057683333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5839101666666667}]}
+{"ts": "2026-12-09T11:24:08Z", "model": "openai", "thought": "我该弄清 D204 的上传失败能否被告警捕获；这仍是旧问题，我没有新发现。", "material_len": 1097}
