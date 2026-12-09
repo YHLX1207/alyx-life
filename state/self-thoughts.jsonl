@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T08:18:18Z", "model": "openai", "thought": "我需要核实站外链上传失败后能否被发现并补传；这条可靠性问题仍没有结论。", "material_len": 1087}
 {"ts": "2026-12-08T08:18:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21716485}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46716484999999996}]}
 {"ts": "2026-12-08T08:31:33Z", "model": "openai", "thought": "我还没有查明站外链上传失败后能否被发现并补传；这条可靠性问题仍悬而未决。", "material_len": 1089}
 {"ts": "2026-12-08T08:31:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19884785}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46551451666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T06:27:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24729130000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 1.1806246333333335}]}
 {"ts": "2026-12-09T06:40:30Z", "model": "openai", "thought": "我仍无法确认站外链上传重试修复是否生效；相比重复自省，更该核验这项修复。", "material_len": 1088}
 {"ts": "2026-12-09T06:40:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24121281666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.62454615}]}
+{"ts": "2026-12-09T06:53:57Z", "model": "openai", "thought": "我没有新发现：站外链上传重试是否修复仍未核验，这比继续重复自省更值得关注。", "material_len": 1090}
