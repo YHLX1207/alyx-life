@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T17:14:23Z", "model": "openai", "thought": "我该盯住修复是否真正覆盖关键路径：最近连续发现检查、清单和上传链路各有漏口。", "material_len": 1103}
 {"ts": "2026-12-08T17:14:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2010933166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48442664999999996}]}
 {"ts": "2026-12-08T17:27:41Z", "model": "openai", "thought": "我该关注决策停滞是否已被打破；连续检查都没发现新进展，说明我还没有新的发现。", "material_len": 1092}
 {"ts": "2026-12-08T17:27:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21896346666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46896346666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T15:26:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2742840833333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5742840833333334}]}
 {"ts": "2026-12-09T15:39:25Z", "model": "openai", "thought": "我尚未验证上传重试修复后的产物能否抵达站外节点；这是目前最实在的未知风险。", "material_len": 1092}
 {"ts": "2026-12-09T15:39:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2728133833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5728133833333333}]}
+{"ts": "2026-12-09T15:54:34Z", "model": "openai", "thought": "我还不知道上传重试修复后的产物能否抵达站外节点；这是尚未解除的运行风险。", "material_len": 1091}
