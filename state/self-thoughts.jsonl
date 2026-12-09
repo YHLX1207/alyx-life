@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T05:37:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2548274}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5214940666666666}]}
 {"ts": "2026-12-08T05:50:59Z", "model": "openai", "thought": "我应确认心跳中断是否已排除；最近没有新证据，决策停滞仍是旧问题。", "material_len": 1120}
 {"ts": "2026-12-08T05:51:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27256284999999997}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5892295166666667}]}
 {"ts": "2026-12-08T06:04:29Z", "model": "openai", "thought": "我最该追查心跳中断的根因；目前仍没有证据证明它已排除。", "material_len": 1114}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T03:59:06Z", "model": "openai", "thought": "我没有新发现；应先确认站外链上传的重试修复是否已送达并生效。", "material_len": 1091}
 {"ts": "2026-12-09T03:59:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2183889}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5017222333333333}]}
 {"ts": "2026-12-09T04:12:27Z", "model": "openai", "thought": "我应追查站外链上传重试修复是否真正生效；这是此前提出的关注点，尚无新证据。", "material_len": 1084}
+{"ts": "2026-12-09T04:12:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23436716666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5010338333333333}]}
