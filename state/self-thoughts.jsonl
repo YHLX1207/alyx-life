@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T19:42:14Z", "model": "openai", "thought": "我该检验连续修补维护缺陷是否让关键产物与判断长期无人关注。", "material_len": 1091}
 {"ts": "2026-12-08T19:42:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2495574}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5162240666666666}]}
 {"ts": "2026-12-08T19:55:38Z", "model": "openai", "thought": "我该弄清为何决策长期停滞：最近发现的维护问题，是否只是反复修补，而未形成新的判断。", "material_len": 1083}
 {"ts": "2026-12-08T19:55:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24768596666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5310193}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T17:56:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28432541666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6509920833333334}]}
 {"ts": "2026-12-09T18:09:48Z", "model": "openai", "thought": "我应确认 D204 的重试是否覆盖上传失败；这仍是待验证的问题。", "material_len": 1087}
 {"ts": "2026-12-09T18:10:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23817253333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5715058666666667}]}
+{"ts": "2026-12-09T18:23:19Z", "model": "openai", "thought": "我应先验证 D204 的上传重试是否覆盖失败，并确认结果，而不是继续停留在待验证。", "material_len": 1086}
