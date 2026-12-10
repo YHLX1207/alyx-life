@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T08:02:36Z", "model": "openai", "thought": "我还没确认站外链上传失败能否被重试和报告；这是眼下最值得追查的风险。", "material_len": 1092}
 {"ts": "2026-12-09T08:02:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19536011666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.9453601166666666}]}
 {"ts": "2026-12-09T08:15:52Z", "model": "openai", "thought": "我还没查清站外链上传失败能否重试并报警；这条风险仍未闭环。", "material_len": 1088}
 {"ts": "2026-12-09T08:16:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24668478333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4966847833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T06:01:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25621401666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5228806833333334}]}
 {"ts": "2026-12-10T06:14:40Z", "model": "openai", "thought": "我该追查决策记录为何停在 277，尽管最近的问题已连续推动脚本修复；这是我尚未解释的落差。", "material_len": 1096}
 {"ts": "2026-12-10T06:14:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22291056666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5062439}]}
+{"ts": "2026-12-10T06:28:04Z", "model": "openai", "thought": "我最该查清的是决策为何停滞：最近的修复没有反映到记录里，而这次我仍没有新的发现。", "material_len": 1099}
