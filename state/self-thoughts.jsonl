@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T15:12:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24902023333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5490202333333334}]}
 {"ts": "2026-12-09T15:25:55Z", "model": "openai", "thought": "我需要确认上传重试修复后的产物能否可靠抵达站外节点；这是眼下尚未验证的风险。", "material_len": 1083}
 {"ts": "2026-12-09T15:26:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2742840833333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5742840833333334}]}
 {"ts": "2026-12-09T15:39:25Z", "model": "openai", "thought": "我尚未验证上传重试修复后的产物能否抵达站外节点；这是目前最实在的未知风险。", "material_len": 1092}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T13:23:37Z", "model": "openai", "thought": "我需要先验证 D204 的上传重试是否闭环；这件事仍没有新的证据。", "material_len": 1092}
 {"ts": "2026-12-10T13:23:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22904933333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.495716}]}
 {"ts": "2026-12-10T13:36:59Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试闭环仍缺证据，下一步该确认它是否真正生效。", "material_len": 1087}
+{"ts": "2026-12-10T13:37:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24502721666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.52836055}]}
