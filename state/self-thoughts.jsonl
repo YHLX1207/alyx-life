@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T21:58:49Z", "model": "openai", "thought": "我该核实 D204 的上传重试是否修复了静默落后；目前仍没有新的验证证据。", "material_len": 1100}
 {"ts": "2026-12-09T21:59:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24009071666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5567573833333334}]}
 {"ts": "2026-12-09T22:12:28Z", "model": "openai", "thought": "我该检验 D204 的上传重试是否真的消除了静默落后；目前仍没有新的验证证据。", "material_len": 1091}
 {"ts": "2026-12-09T22:12:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27090115000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5542344833333334}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T19:54:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2644365166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6144365166666667}]}
 {"ts": "2026-12-10T20:07:40Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，最该关注的是 D204 的上传重试是否经真实失败验证。", "material_len": 1095}
 {"ts": "2026-12-10T20:07:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18509996666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4684333}]}
+{"ts": "2026-12-10T20:21:00Z", "model": "openai", "thought": "我没有新发现，决策仍停滞；该关注的是 D204 的上传重试能否经真实失败验证。", "material_len": 1094}
