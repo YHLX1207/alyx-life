@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T01:58:33Z", "model": "openai", "thought": "我需要先确认站外链上传重试是否已落地；此前的关注点仍未有新进展。", "material_len": 1088}
 {"ts": "2026-12-09T01:58:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27552118333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5588545166666666}]}
 {"ts": "2026-12-09T02:11:55Z", "model": "openai", "thought": "我应确认站外链上传重试是否已落地；目前没有新证据，仍是上次的关注点。", "material_len": 1086}
 {"ts": "2026-12-09T02:12:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2753361166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.55866945}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T23:59:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25935603333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5093560333333333}]}
 {"ts": "2026-12-10T00:12:38Z", "model": "openai", "thought": "我该弄清 D204 的上传重试是否经真实 CI 验证；此前提过，但仍没有验证结果。", "material_len": 1099}
 {"ts": "2026-12-10T00:12:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26478331666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5814499833333334}]}
+{"ts": "2026-12-10T00:26:05Z", "model": "openai", "thought": "我仍没有 D204 上传重试经真实 CI 验证的结果；现在最该查清它是否真正生效。", "material_len": 1095}
