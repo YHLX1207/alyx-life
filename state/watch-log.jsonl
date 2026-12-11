@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T10:16:56Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 252.27, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-12-09T10:30:25Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 252.49, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-12-09T10:43:56Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 252.72, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-12-09T10:57:17Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 252.94, "beats": 152}], "takeover_needed": true}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T06:24:17Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 296.39, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-12-11T06:37:33Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 296.61, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-12-11T06:50:52Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 296.84, "beats": 152}], "takeover_needed": true}
+{"ts": "2026-12-11T07:04:17Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 297.06, "beats": 152}], "takeover_needed": true}
