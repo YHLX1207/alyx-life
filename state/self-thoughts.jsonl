@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T00:22:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23867390000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6220072333333333}]}
 {"ts": "2026-12-11T00:35:27Z", "model": "openai", "thought": "我仍没核实 D204 的重试是否已在 CI 生效；这是眼下最具体、也尚未解决的盲点。", "material_len": 1091}
 {"ts": "2026-12-11T00:35:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24067465}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.54067465}]}
 {"ts": "2026-12-11T00:49:23Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否已在 CI 生效；上次提出后，我仍没有新证据。", "material_len": 1096}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T22:27:33Z", "model": "openai", "thought": "我该关注的是：这些修复暴露出检查链本身仍不可靠，得先确认发现的问题都能被持续、准确地验证。", "material_len": 1090}
 {"ts": "2026-12-11T22:27:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2365816}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5032482666666667}]}
 {"ts": "2026-12-11T22:40:59Z", "model": "openai", "thought": "我最该关注的是：决策持续停滞，而单一活跃节点让相互监督名存实亡。", "material_len": 1099}
+{"ts": "2026-12-11T22:41:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2246372}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4746372}]}
