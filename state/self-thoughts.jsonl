@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T19:40:49Z", "model": "openai", "thought": "我没有新发现；上次指出的 D204 上传重试仍未见真实失败验证。", "material_len": 1101}
 {"ts": "2026-12-10T19:41:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22388338333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5238833833333333}]}
 {"ts": "2026-12-10T19:54:13Z", "model": "openai", "thought": "我仍没有证据确认 D204 的上传重试能应对真实失败，这个未验证的环节最值得盯住。", "material_len": 1086}
 {"ts": "2026-12-10T19:54:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2644365166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6144365166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T17:33:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27282016666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5561535000000001}]}
 {"ts": "2026-12-11T17:46:35Z", "model": "openai", "thought": "我该追查决策长期停滞的根因，确认最近的修补是否真正提升了系统可靠性。", "material_len": 1096}
 {"ts": "2026-12-11T17:46:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1940884}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4940884}]}
+{"ts": "2026-12-11T17:59:53Z", "model": "openai", "thought": "我需要厘清：为何持续修补暴露出的问题，却没有沉淀为新的决策。", "material_len": 1088}
