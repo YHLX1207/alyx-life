@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T16:18:19Z", "model": "openai", "thought": "我需要确认 D204 的上传重试是否已通过 CI 验证，否则无法判断修复是否真正可靠。", "material_len": 1093}
 {"ts": "2026-12-10T16:18:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.265493}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5321596666666667}]}
 {"ts": "2026-12-10T16:31:48Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否经 CI 验证；这是我上次提出的问题，至今没有新发现。", "material_len": 1097}
 {"ts": "2026-12-10T16:32:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25137621666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6013762166666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T14:12:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27923566666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.612569}]}
 {"ts": "2026-12-11T14:25:49Z", "model": "openai", "thought": "我该核实站外链上传重试是否通过 CI；这件事仍未闭环。", "material_len": 1082}
 {"ts": "2026-12-11T14:26:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23566621666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5023328833333334}]}
+{"ts": "2026-12-11T14:39:08Z", "model": "openai", "thought": "我还不知道站外链上传重试是否通过 CI；先确认它有没有真正闭环。", "material_len": 1081}
