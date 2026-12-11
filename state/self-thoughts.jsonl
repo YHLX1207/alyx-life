@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T20:47:42Z", "model": "openai", "thought": "我现在最该关注的是：决策停滞仍未打破，而 D204 的重试修复也缺少真实故障验证。", "material_len": 1094}
 {"ts": "2026-12-10T20:47:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27702018333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5770201833333334}]}
 {"ts": "2026-12-10T21:01:09Z", "model": "openai", "thought": "我现在最该关注的是：决策仍然停滞，我没有新发现，D204 的修复也还缺少真实故障验证。", "material_len": 1095}
 {"ts": "2026-12-10T21:01:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25707898333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5404123166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T18:40:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28635673333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6363567333333333}]}
 {"ts": "2026-12-11T18:53:38Z", "model": "openai", "thought": "我该关注修复是否只堵住单点故障，而没有补上跨工具的一致性保障。", "material_len": 1088}
 {"ts": "2026-12-11T18:53:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22705455}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4937212166666667}]}
+{"ts": "2026-12-11T19:07:07Z", "model": "openai", "thought": "我该追查修复后是否有验证闭环，避免补丁提交了，故障却仍会悄悄复发。", "material_len": 1085}
