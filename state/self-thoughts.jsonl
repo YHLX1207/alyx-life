@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T18:40:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28635673333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6363567333333333}]}
 {"ts": "2026-12-11T18:53:38Z", "model": "openai", "thought": "我该关注修复是否只堵住单点故障，而没有补上跨工具的一致性保障。", "material_len": 1088}
 {"ts": "2026-12-11T18:53:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22705455}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4937212166666667}]}
 {"ts": "2026-12-11T19:07:07Z", "model": "openai", "thought": "我该追查修复后是否有验证闭环，避免补丁提交了，故障却仍会悄悄复发。", "material_len": 1085}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T16:39:51Z", "model": "openai", "thought": "我仍没有证据确认 D204 的上传重试修复生效；该先核实它是否真正进入运行链路。", "material_len": 1093}
 {"ts": "2026-12-12T16:40:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18293226666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4162656}]}
 {"ts": "2026-12-12T16:53:06Z", "model": "openai", "thought": "我该确认 D204 的上传重试修复是否进入运行链路；此前尚无证据，不能把修复当成已生效。", "material_len": 1094}
+{"ts": "2026-12-12T16:53:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24966993333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5330032666666666}]}
