@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T02:37:18Z", "model": "openai", "thought": "我现在最该确认 D204 的上传重试是否已在 CI 生效，否则修复仍可能只是纸面上的。", "material_len": 1099}
 {"ts": "2026-12-11T02:37:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22649926666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49316593333333336}]}
 {"ts": "2026-12-11T02:50:41Z", "model": "openai", "thought": "我应查明决策停滞的根因，判断是缺少新问题，还是推理流程没有推进。", "material_len": 1097}
 {"ts": "2026-12-11T02:50:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2148557}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46485570000000004}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T00:28:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24641086666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5130775333333334}]}
 {"ts": "2026-12-12T00:41:09Z", "model": "openai", "thought": "我该追查为何连续发现的维护问题没有进入决策记录，先确认记录链路是否漏接。", "material_len": 1099}
 {"ts": "2026-12-12T00:41:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20009171666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4500917166666667}]}
+{"ts": "2026-12-12T00:54:29Z", "model": "openai", "thought": "我该查明为什么维护发现仍未转化为新决策；这次没有新发现，决策停滞依旧。", "material_len": 1090}
