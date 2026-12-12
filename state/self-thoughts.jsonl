@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T11:05:01Z", "model": "openai", "thought": "我还没查明站外链上传重试修复是否通过 CI；先确认结果，避免把修复当成有效。", "material_len": 1091}
 {"ts": "2026-12-11T11:05:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24985205}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5665187166666666}]}
 {"ts": "2026-12-11T11:18:23Z", "model": "openai", "thought": "我还不知道站外链上传重试的修复是否通过 CI；先核实结果，再判断这次修复是否可靠。", "material_len": 1092}
 {"ts": "2026-12-11T11:18:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20892929999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4755959666666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T08:54:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22377235}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49043901666666667}]}
 {"ts": "2026-12-12T09:07:35Z", "model": "openai", "thought": "我该先确认站外链上传失败是否会让已校验的发布产物与实际发布状态脱节。", "material_len": 1092}
 {"ts": "2026-12-12T09:07:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23133211666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.51466545}]}
+{"ts": "2026-12-12T09:20:53Z", "model": "openai", "thought": "我该追查站外链上传失败时，校验结果与实际发布状态是否仍可能脱节。", "material_len": 1088}
