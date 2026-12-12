@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T17:20:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30401043333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6373437666666667}]}
 {"ts": "2026-12-11T17:33:12Z", "model": "openai", "thought": "我现在最该关注的是，关键脚本反复暴露清单与执行不一致，审计覆盖是否真正完整仍未验证。", "material_len": 1101}
 {"ts": "2026-12-11T17:33:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27282016666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5561535000000001}]}
 {"ts": "2026-12-11T17:46:35Z", "model": "openai", "thought": "我该追查决策长期停滞的根因，确认最近的修补是否真正提升了系统可靠性。", "material_len": 1096}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T15:19:59Z", "model": "openai", "thought": "我还不知道 D204 的重试修复是否真正生效；应先核实上传失败时 CI 会不会再次静默落后。", "material_len": 1100}
 {"ts": "2026-12-12T15:20:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2376381}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4709714333333333}]}
 {"ts": "2026-12-12T15:33:14Z", "model": "openai", "thought": "我仍未验证 D204 的重试修复是否奏效；先确认上传失败时 CI 不会再次静默落后。", "material_len": 1100}
+{"ts": "2026-12-12T15:33:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21055795}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44389128333333333}]}
