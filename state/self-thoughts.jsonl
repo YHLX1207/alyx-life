@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T23:19:49Z", "model": "openai", "thought": "我仍无法确认 D204 的上传重试是否在真实 CI 中闭环；这个关键证据尚未出现。", "material_len": 1092}
 {"ts": "2026-12-12T23:20:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24765335000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5643200166666666}]}
 {"ts": "2026-12-12T23:33:13Z", "model": "openai", "thought": "我仍看不到 D204 的上传重试是否经过真实 CI 验证；这次没有新证据。", "material_len": 1095}
 {"ts": "2026-12-12T23:33:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24137714999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5413771500000001}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T21:06:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22326975}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48993641666666665}]}
 {"ts": "2026-12-13T21:19:12Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试是否通过 CI 仍未确认，这仍是唯一悬而未决的具体问题。", "material_len": 1099}
 {"ts": "2026-12-13T21:19:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24922698333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5492269833333334}]}
+{"ts": "2026-12-13T21:32:33Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试是否通过 CI 仍未确认，这个悬而未决的问题还在。", "material_len": 1099}
