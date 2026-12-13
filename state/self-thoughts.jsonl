@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T13:06:51Z", "model": "openai", "thought": "我该关注的是把已发现的检查盲区落实为可验证的修复，而不只是继续报告决策停滞。", "material_len": 1089}
 {"ts": "2026-12-12T13:07:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24565431666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47898765}]}
 {"ts": "2026-12-12T13:20:10Z", "model": "openai", "thought": "我最该查清关键脚本为何仍不在一致性审计清单中，避免修复与审计再次错位。", "material_len": 1092}
 {"ts": "2026-12-12T13:20:22Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21541635}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46541635}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T10:53:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22572823333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5257282333333333}]}
 {"ts": "2026-12-13T11:06:49Z", "model": "openai", "thought": "我没有新发现：最该关注的是确认 D204 的上传重试是否通过 CI 验证。", "material_len": 1095}
 {"ts": "2026-12-13T11:06:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17340156666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44006823333333334}]}
+{"ts": "2026-12-13T11:20:00Z", "model": "openai", "thought": "我现在没有新发现；最该关注的是确认 D204 的上传重试是否通过 CI 验证。", "material_len": 1091}
